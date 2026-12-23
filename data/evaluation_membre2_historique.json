@@ -1,0 +1,35 @@
+{
+  "test_loss_metrics": {
+    "test_loss": null,
+    "test_runtime": 1.6802,
+    "test_samples_per_second": 53.566,
+    "test_steps_per_second": 13.689,
+    "epoch": 3.0
+  },
+  "rouge": {
+    "rouge1": 0.0,
+    "rouge2": 0.0,
+    "rougeL": 0.0,
+    "rougeLsum": 0.0
+  },
+  "bleu": {
+    "score": 0.0,
+    "counts": "[0, 0, 0, 0]",
+    "totals": "[90, 0, 0, 0]",
+    "precisions": "[0.0, 0.0, 0.0, 0.0]",
+    "bp": 1.951803654533872e-18,
+    "sys_len": 90.0,
+    "ref_len": 3760.0
+  },
+  "base_model": "google/mt5-small",
+  "train_examples": 420,
+  "validation_examples": 90,
+  "test_examples": 90,
+  "languages": [
+    "fr",
+    "en",
+    "de",
+    "es",
+    "ar"
+  ]
+}

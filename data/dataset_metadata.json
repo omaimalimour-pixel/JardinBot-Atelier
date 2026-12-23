@@ -1,0 +1,43 @@
+{
+  "projet": "JardinBot",
+  "source_effective": "Kaggle",
+  "source_file": "dataset_plants_v5.jsonl",
+  "dataset_id": "gabriellaamorim/gardening-q-and-a",
+  "source_url": "https://www.kaggle.com/datasets/gabriellaamorim/gardening-q-and-a",
+  "langues_cibles": {
+    "en": "Anglais",
+    "fr": "Français",
+    "ar": "Arabe",
+    "es": "Espagnol",
+    "de": "Allemand"
+  },
+  "langues_presentes": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr"
+  ],
+  "modeles_traduction": {
+    "fr": "Helsinki-NLP/opus-mt-en-fr",
+    "ar": "Helsinki-NLP/opus-mt-en-ar",
+    "es": "Helsinki-NLP/opus-mt-en-es",
+    "de": "Helsinki-NLP/opus-mt-en-de"
+  },
+  "tokenizer": "google/mt5-small",
+  "longueurs_max": {
+    "question": 128,
+    "reponse": 256
+  },
+  "graine": 42,
+  "exemples_par_jeu": {
+    "train": 420,
+    "validation": 90,
+    "test": 90
+  },
+  "notes": [
+    "Le mode Démo utilise des exemples pédagogiques.",
+    "Les catégories sont indicatives et les traductions demandent une relecture humaine.",
+    "Pour entraîner un mT5, sélectionner input_ids, attention_mask et labels."
+  ]
+}

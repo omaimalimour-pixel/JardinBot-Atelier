@@ -1,0 +1,72 @@
+{
+  "fr": {
+    "arrosage": [["pot|pots|jardinière|bac|bacs|conteneur", "arroser|arrosage|arrose|arrosages|soif|terreau sec|terre sèche"]],
+    "drainage": [["drainage|drainer|trou sous le pot|trous sous le pot|sans trou|sans trous|eau stagne|eau ne s écoule pas"]],
+    "semis": [["graine|graines|semis|semer", "profondeur|profond|profonde|enterrer|enfouir|centimètres"]],
+    "lumiere": [["semis|plantule|plantules|pousses", "s allongent|s étirent|trop longs|grandissent trop|filent|filage|manque de lumière|fenêtre|tiges fines"]],
+    "compost": [["compost mûr|compost fini|compost maison|compost bien décomposé"], ["compost", "utiliser|usage|appliquer|mettre|mélanger"]],
+    "paillage": [["paillage|paillis|pailler|couvrir le sol"]],
+    "rempotage": [["rempoter|rempotage|changer de pot|pot trop petit|pot plus grand|racines à l étroit|racines serrées|racines serrées dans le pot"]],
+    "gel": [["gelée|gelées|gèle|gel|nuit froide|coup de froid|voile d hivernage"]],
+    "fertilisation-pot": [["pot|pots|jardinière|bac|bacs|conteneur", "engrais|fertiliser|fertilisation|fertilisant|nourrir"]],
+    "pucerons": [["puceron|pucerons"]],
+    "pourriture-racines": [["pourriture des racines|racines pourries|racines brunes et molles|racines marron et molles"], ["flétrit|flétrie|flétrissement|ramollit|feuilles tombent", "terreau humide|terre humide|sol humide|substrat mouillé|terreau trempé"]],
+    "oidium": [["oïdium|maladie du blanc|poudre blanche sur les feuilles|poudre blanche sur mes feuilles|dépôt blanc farineux|taches poudreuses"], ["feuille|feuilles|feuillage", "poudre blanche|pellicule blanche|dépôt blanc|aspect farineux"]]
+  },
+  "en": {
+    "arrosage": [["pot|pots|potted|container|containers|planter|balcony", "water|watering|thirsty|dry soil|dry compost"]],
+    "drainage": [["drainage|drain holes|drain hole|holes in the pot|holes at the bottom|pot without holes|pot with no holes|water does not drain|water isn t draining"]],
+    "semis": [["seed|seeds|sow|sowing", "deep|depth|deeper|bury|buried|inches below"]],
+    "lumiere": [["seedling|seedlings|sprout|sprouts|young plants", "leggy|stretching|stretch|tall thin|long stems|toward the window|towards the window|not enough light"]],
+    "compost": [["finished compost|mature compost|homemade compost|well rotted compost"], ["compost", "use|using|apply|application|mix|add"]],
+    "paillage": [["mulch|mulching|mulched|cover bare soil"]],
+    "rempotage": [["repot|repotting|root bound|rootbound|pot bound|pot too small|bigger pot|larger pot|roots circling|roots crowded"]],
+    "gel": [["frost|freezing night|freeze tonight|cold night|cold snap|garden fleece"]],
+    "fertilisation-pot": [["pot|pots|potted|container|containers|planter|balcony", "fertilizer|fertiliser|fertilize|fertilise|feed|plant food|fertilizing|fertilising"]],
+    "pucerons": [["aphid|aphids|greenfly|greenflies|blackfly|plant lice"]],
+    "pourriture-racines": [["root rot|rotting roots|rotten roots|brown mushy roots|soft brown roots"], ["wilt|wilts|wilting|drooping", "wet soil|moist soil|soil is wet|soil is moist|damp soil|wet compost|soggy soil"]],
+    "oidium": [["powdery mildew|white powder on leaves|white powder on my leaves|powdery white spots"], ["leaf|leaves|foliage", "white powder|white dust|white powdery coating|flour like coating"]]
+  },
+  "ar": {
+    "arrosage": [["أصيص|الأصيص|أصص|أصيصه|وعاء|الوعاء|حوض|الحوض|شرفة|الشرفة", "أسقي|اسقي|سقي|السقي|أسق|أروي|الري|ري|الماء|تربة جافة|التربة جافة"]],
+    "drainage": [["ثقوب التصريف|فتحات التصريف|فتحات تصريف|ثقوب تصريف|تصريف الماء|تصريف المياه|بدون ثقوب|بلا فتحات|الماء لا يخرج|ماء راكد"]],
+    "semis": [["بذور|البذور|بذرة|البذرة|البذر|بذر|زراعة", "عمق|العمق|عميق|أدفن|دفن"]],
+    "lumiere": [["شتلات|الشتلات|شتلة|الشتلة|بادرات|البادرات", "تطول|طويلة|تستطيل|تتمدد|النافذة|ضوء|قلة الضوء|سيقان رفيعة"]],
+    "compost": [["السماد العضوي الناضج|سماد عضوي ناضج|الكمبوست الناضج|كمبوست جاهز|الكمبوست الجاهز"], ["كمبوست|الكمبوست", "استخدم|أستخدم|استعمال|أخلط|أضيف|خلط"]],
+    "paillage": [["المهاد|مهاد|التغطية العضوية|تغطية التربة|فرش التربة"]],
+    "rempotage": [["أصيص أكبر|وعاء أكبر|أغير الأصيص|تغيير الأصيص|نقل النبات إلى أصيص|ازدحام الجذور|الجذور مزدحمة"]],
+    "gel": [["صقيع|الصقيع|ليلة باردة|برد الليل|تجمد|برودة الليل"]],
+    "fertilisation-pot": [["أصيص|الأصيص|أصص|وعاء|الوعاء|حوض|الحوض", "سماد|السماد|تسميد|التسميد|أسمد|أضيف السماد"]],
+    "pucerons": [["حشرة المن|حشرات المن|حشرات من|حشرة من|آفة المن|مستعمرة المن"]],
+    "pourriture-racines": [["تعفن الجذور|جذور متعفنة|الجذور المتعفنة"], ["يذبل|ذبول|الذبول|تذبل|ذابلة", "تربة رطبة|التربة رطبة|تربة مبللة|التربة مبللة|تربة مشبعة"]],
+    "oidium": [["البياض الدقيقي|بياض دقيقي|مسحوق أبيض على الأوراق|بقع مسحوقية"], ["أوراق|الأوراق|ورقة|الورقة", "مسحوق أبيض|طبقة بيضاء|بقع بيضاء مسحوقية"]]
+  },
+  "es": {
+    "arrosage": [["maceta|macetas|tiesto|tiestos|contenedor|recipiente|jardinera", "regar|riego|riega|riegas|agua|sustrato seco|tierra seca"]],
+    "drainage": [["drenaje|agujeros de drenaje|orificios de drenaje|sin agujeros|sin orificios|agua estancada|agua no sale|no drena|no escurre"]],
+    "semis": [["semilla|semillas|sembrar|siembra", "profundidad|profundo|hondo|enterrar|entierro"]],
+    "lumiere": [["plántula|plántulas|semillero|brotes", "se alargan|se estiran|largas|ahiladas|ahilamiento|ventana|falta luz|tallos finos"]],
+    "compost": [["compost maduro|compost listo|compost casero|composta madura"], ["compost|composta", "usar|utilizar|mezclar|aplicar|incorporar"]],
+    "paillage": [["acolchado|acolchar|mulch|mantillo|cubrir el suelo"]],
+    "rempotage": [["trasplantar a otra maceta|cambiar de maceta|maceta más grande|maceta pequeña|raíces apretadas|raíces en espiral|raíces enmarañadas"]],
+    "gel": [["helada|heladas|noche fría|noche helada|cubierta antiheladas|se congela|congelación"]],
+    "fertilisation-pot": [["maceta|macetas|tiesto|tiestos|contenedor|jardinera", "fertilizar|fertilizante|abono|abonar|abonado"]],
+    "pucerons": [["pulgón|pulgones|áfido|áfidos"]],
+    "pourriture-racines": [["pudrición de raíces|pudrición radicular|pudrición de las raíces|raíces podridas"], ["se marchita|marchita|marchitez|marchitamiento", "sustrato húmedo|tierra húmeda|tierra mojada|suelo húmedo|tierra está húmeda|tierra está mojada"]],
+    "oidium": [["oídio|oidio|mildiu polvoriento|polvo blanco en las hojas"], ["hoja|hojas|follaje", "polvo blanco|capa blanquecina|manchas polvorientas"]]
+  },
+  "de": {
+    "arrosage": [["topf|töpfe|topfpflanze|topfpflanzen|kübel|pflanzkübel|blumentopf|balkonkasten", "gießen|gieße|guss|wässern|bewässerung|trockene erde|erde ist trocken"]],
+    "drainage": [["drainage|abzugslöcher|abzugsloch|abflussloch|abflusslöcher|loch im topf|löcher im topf|topf ohne löcher|wasser läuft nicht ab"]],
+    "semis": [["samen|saat|aussaat|säen", "tief|tiefe|saattiefe|aussaattiefe|eingraben|vergraben"]],
+    "lumiere": [["sämling|sämlinge|keimling|keimlinge|jungpflanzen", "lang|vergeilen|vergeilt|vergeilung|dünne stängel|fenster|zu wenig licht|lichtmangel"]],
+    "compost": [["reifer kompost|reifen kompost|fertiger kompost|fertigen kompost"], ["kompost", "nutzen|verwenden|einarbeiten|ausbringen|mischen"]],
+    "paillage": [["mulch|mulchen|mulchschicht|boden abdecken"]],
+    "rempotage": [["umtopfen|umgetopft|größerer topf|größeren topf|topf zu klein|topfwechsel|wurzeln kreisen|wurzeln wachsen aus dem topf"]],
+    "gel": [["frost|nachtfrost|kalte nacht|kalten nacht|kalte nächte|frostschutz|frostgefahr"]],
+    "fertilisation-pot": [["topf|töpfe|topfpflanze|topfpflanzen|kübel|pflanzkübel|blumentopf|balkonkasten", "düngen|dünger|düngung|flüssigdünger"]],
+    "pucerons": [["blattlaus|blattläuse|blattläusen"]],
+    "pourriture-racines": [["wurzelfäule|faulende wurzeln|verfaulte wurzeln|braune weiche wurzeln"], ["welkt|welken|welk|schlapp|hängen", "feuchte erde|feuchter erde|nasse erde|nasser erde|erde feucht|erde ist feucht"]],
+    "oidium": [["mehltau|echter mehltau|weißer staub auf blättern"], ["blatt|blätter|blättern", "weißer belag|weißen belag|weißes pulver|weißer staub|mehliger belag"]]
+  }
+}

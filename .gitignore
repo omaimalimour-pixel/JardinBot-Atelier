@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+jardinbot_model/*
+!jardinbot_model/README.md

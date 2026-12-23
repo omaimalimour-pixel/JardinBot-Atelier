@@ -1,0 +1,70 @@
+.stApp {
+  background: #f5f4ec;
+  color: #24372f;
+}
+.block-container { max-width: 1190px; padding-top: 2.25rem; padding-bottom: 3.5rem; }
+[data-testid="stHeader"] { background: transparent; }
+.atelier-brand { display: flex; gap: .8rem; min-height: 58px; align-items: center; }
+.atelier-emblem {
+  display: grid; place-items: center; width: 42px; height: 42px; flex: 0 0 42px;
+  border-radius: 14px; background: #244b39; color: #f2dfab; font-family: Georgia, serif;
+  font-size: 1.35rem; line-height: 1;
+}
+.atelier-wordmark { color: #183728; font-family: Georgia, serif; font-size: 1.55rem; letter-spacing: -.045em; line-height: 1.02; }
+.atelier-edition { margin-top: .16rem; font-size: .75rem; color: #5c6c61; letter-spacing: .045em; }
+.atelier-hero {
+  display: grid; grid-template-columns: 1.15fr 1fr; position: relative; isolation: isolate;
+  overflow: hidden; min-height: 300px; border-radius: 26px; background: #1b382d;
+  color: #fbf8ed; margin: .14rem 0 .54rem; box-shadow: 0 21px 35px -30px #142e2470;
+}
+.atelier-hero-content { min-width: 0; padding: 2.35rem 2.55rem 2.2rem; position: relative; z-index: 1; align-self: center; }
+.atelier-kicker { color: #dfcc9d; letter-spacing: .13em; text-transform: uppercase; font-weight: 650; font-size: .69rem; }
+.atelier-hero h1 {
+  font: 500 clamp(2.65rem, 6.5vw, 5.4rem)/.97 Georgia, serif; letter-spacing: -.065em;
+  color: #fff9eb; margin: .65rem 0 .95rem; padding: 0;
+}
+.atelier-hero p { color: #e2e8d8; margin: 0; max-width: 34ch; line-height: 1.55; font-size: .94rem; }
+.atelier-photo { position: relative; min-width: 0; overflow: hidden; background: #4a653e; }
+.atelier-photo img { width: 100%; height: 100%; position: absolute; object-fit: cover; object-position: 55% 52%; }
+.atelier-photo::after { position: absolute; content: ""; inset: 0; pointer-events: none;
+  background: linear-gradient(90deg, #1b382d 0%, #1b382d53 24%, transparent 55%); }
+.atelier-pagehead { margin: .3rem 0 .9rem; padding: .65rem 0 .9rem; border-bottom: 1px solid #dddcd0; }
+.atelier-pagehead h1 { font: 500 clamp(2rem, 5vw, 3.65rem)/1.03 Georgia, serif; margin: 0 0 .4rem; padding: 0; letter-spacing: -.055em; color: #1b382d; }
+.atelier-pagehead p { color: #5d695d; max-width: 68ch; margin: 0; line-height: 1.5; }
+.atelier-copy { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.65; }
+.atelier-panel-title { margin-left: 0; color: #203b2e; font: 500 1.53rem/1.13 Georgia, serif; letter-spacing: -.04em; }
+.atelier-meta { display: inline-block; margin-bottom: .35rem; padding: .28rem .62rem; border-radius: 100px;
+  background: #e6eddf; color: #31513b; font-weight: 640; font-size: .76rem; }
+.atelier-empty-intro { color: #536458; max-width: 49ch; line-height: 1.6; margin: .65rem 0 .4rem; }
+.atelier-guide-title { color: #264032; font: 500 1.27rem/1.22 Georgia, serif; letter-spacing: -.024em; margin: 0 0 .35rem; }
+.atelier-side-copy { color: #56665a; line-height: 1.52; font-size: .9rem; margin: .4rem 0 .65rem; }
+.st-key-atelier_workbench [data-testid="stVerticalBlockBorderWrapper"],
+.st-key-atelier_shortcuts [data-testid="stVerticalBlockBorderWrapper"] { border-color: #e1e3d7; }
+div[data-testid="stVerticalBlockBorderWrapper"] { border-radius: 18px; background: #fffdf6; }
+[data-testid="stChatMessage"] { background: #f2f5ed; border: 1px solid #e4e9dc; border-radius: 16px; }
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) { background: #f6f1e6; border-color: #eee8d9; }
+[data-testid="stChatInput"] textarea { color: #173629; }
+.stButton > button, .stDownloadButton > button, [data-testid="stLinkButton"] a {
+  border-radius: 11px; transition: background-color .18s ease, border-color .18s ease;
+}
+.stButton > button { min-height: 38px; }
+.st-key-atelier_nav [role="radiogroup"] { gap: .32rem; flex-wrap: wrap; margin: .18rem 0 .25rem; }
+.st-key-atelier_nav [role="radiogroup"] label {
+  padding: .38rem .73rem; margin: 0; border: 1px solid transparent; border-radius: 100px;
+}
+.st-key-atelier_nav [role="radiogroup"] label:has(input:checked) {
+  background: #e2ebdb; border-color: #cfdec9;
+}
+.st-key-atelier_nav [role="radiogroup"] p { white-space: nowrap; font-size: .88rem; }
+.st-key-atelier_workbench [data-testid="stChatMessage"] { margin-bottom: .35rem; }
+@media (max-width: 670px) {
+  .block-container { padding-top: 1.25rem; }
+  .atelier-brand { min-height: 40px; }
+  .atelier-hero { grid-template-columns: 1fr; min-height: auto; border-radius: 18px; }
+  .atelier-hero-content { padding: 1.12rem 1.3rem 1.24rem; }
+  .atelier-hero h1 { font-size: clamp(2.15rem, 10vw, 3.65rem); margin: .4rem 0 .55rem; }
+  .atelier-photo { min-height: 102px; }
+  .atelier-photo::after { background: linear-gradient(180deg, #1b382d 0, transparent 76%); }
+  .atelier-kicker { font-size: .64rem; letter-spacing: .09em; }
+  .atelier-hero p { font-size: .87rem; }
+}

@@ -1,0 +1,73 @@
+"""Évalue la recherche seule sur le CSV de test du membre 1."""
+
+import argparse
+import csv
+import io
+import json
+import re
+import unicodedata
+from collections import Counter
+from pathlib import Path
+from zipfile import ZipFile
+
+from jardinbot_engine import Engine
+
+
+def words(text):
+    normalized = unicodedata.normalize("NFKC", text).casefold()
+    return Counter(re.findall(r"[^\W_]+", normalized))
+
+
+def lexical_f1(prediction, reference):
+    predicted, expected = words(prediction), words(reference)
+    size = sum(predicted.values()) + sum(expected.values())
+    return 2 * sum((predicted & expected).values()) / size if size else 0.0
+
+
+def evaluate(project, archive):
+    with ZipFile(archive) as source:
+        data = list(csv.DictReader(io.StringIO(source.read("dataset_test.csv").decode("utf-8-sig"))))
+    if not data or any(row.get("split") != "test" for row in data):
+        raise ValueError("L’archive doit contenir le jeu Test du membre 1.")
+
+    engine = Engine(project)
+    by_language = {}
+    for row in data:
+        selected = by_language.setdefault(row["language"], {"total": 0, "answered": 0, "f1": 0.0})
+        selected["total"] += 1
+        answer = engine.answer(row["question"], row["language"], mode="retrieval")
+        if answer.mode == "retrieval":
+            selected["answered"] += 1
+            selected["f1"] += lexical_f1(answer.text, row["answer"])
+    return {
+        "mode": "recherche",
+        "jeu": "test",
+        "reference": "dataset_test.csv",
+        "nombre_questions": len(data),
+        "par_langue": [
+            {
+                "Langue": lang,
+                "Questions": v["total"],
+                "Réponses trouvées": v["answered"],
+                "Couverture (%)": round(100 * v["answered"] / v["total"], 1),
+                "F1 mots (%)": round(100 * v["f1"] / v["total"], 1),
+            }
+            for lang, v in sorted(by_language.items())
+        ],
+        "note": "Le F1 compare les mots, y compris les réponses manquantes (score zéro). "
+                "Il ne juge pas la justesse horticole et ne mesure pas mT5.",
+    }
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("archive", type=Path, help="Archive ZIP des données du membre 1")
+    parser.add_argument("--sortie", type=Path, default=Path(__file__).parent / "data/evaluation_recherche.json")
+    args = parser.parse_args()
+    results = evaluate(Path(__file__).resolve().parent, args.archive)
+    args.sortie.write_text(json.dumps(results, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"{results['nombre_questions']} questions test · {args.sortie.name}")
+
+
+if __name__ == "__main__":
+    main()

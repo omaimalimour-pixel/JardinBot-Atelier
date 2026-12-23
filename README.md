@@ -1,0 +1,60 @@
+# JardinBot Atelier · Application v2
+
+Ce dépôt réunit l’application JardinBot Atelier, les deux notebooks Colab, le corpus et les documents de remise. Elle utilise le corpus préparé par le membre 1 et accepte le modèle mT5 exporté par le notebook du membre 2. Les conseils sont disponibles en français, anglais, arabe, espagnol et allemand.
+
+## Ouvrir l’application sur Windows
+
+1. Décompresse l’archive dans un dossier.
+2. Avec Python 3.11 installé, double-clique sur **Lancer_JardinBot.cmd**. La première installation peut prendre quelques minutes.
+3. Le navigateur s’ouvre sur l’application. Sinon, ouvre l’adresse locale affichée dans la fenêtre de lancement.
+
+Tu peux aussi lancer ces commandes dans un terminal ouvert dans le dossier JardinBot.
+
+```powershell
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py --server.address localhost
+```
+
+L’application démarre en recherche sourcée lorsque les poids de mT5 ne sont pas installés. Elle reconnaît des reformulations courantes, cherche une réponse dans les fiches ou le corpus d’entraînement de la langue choisie, affiche la source et propose des questions proches si la demande manque de précision.
+
+## Parcours de démonstration
+
+| Rubrique | À essayer |
+|---|---|
+| **Assistant** | Pose « Quel est le bon moment pour arroser ? », ouvre la source et garde le conseil. |
+| **Diagnostic** | Saisis « Basilic », indique un flétrissement et un terreau détrempé. Examine les indices et enregistre l’observation. Les pistes orientent des vérifications. |
+| **Bibliothèque** | Filtre les fiches puis ouvre **Comparer les langues** pour lire les deux versions côte à côte. |
+| **Carnet** | Ajoute une observation, fixe une date à une action et coche-la. Télécharge le calendrier `.ics` ou sauvegarde les éléments en JSON pour les réimporter lors d’une autre session. |
+| **Qualité** | Parcours les chiffres du corpus et les évaluations de la recherche et de mT5. |
+
+Le carnet reste dans la session en cours. La sauvegarde JSON permet de conserver tes notes et tes actions. Le diagnostic guidé utilise des observations et des règles horticoles. Il affiche des pistes plutôt que des certitudes.
+
+## Entraîner et intégrer mT5
+
+1. Ouvre le notebook `notebooks/JardinBot_Membre2_Entrainement_Colab.ipynb` dans Colab. Choisis un environnement GPU et utilise `donnees/JardinBot_Membre1_5_langues.zip` quand le notebook demande les données.
+2. Exécute la chaîne d’entraînement et relis les prédictions rapportées par langue. La version reçue du membre 2 présentait une perte de test non calculable et des scores BLEU et ROUGE à zéro. La rubrique **Qualité** garde cet historique.
+3. Quand le notebook exporte une archive, extrais le dossier `jardinbot_model` au même niveau que `app.py` et installe les dépendances du modèle.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r requirements-mt5.txt
+```
+
+4. Redémarre l’application. Dans la barre latérale, choisis **Modèle mT5** ou **Automatique**. Utilise les poids et le tokenizer du même export. Le mode automatique bascule vers une fiche si le chargement ou la génération échoue.
+
+## Publier
+
+Dans un dépôt GitHub que l’équipe administre, place `app.py`, `jardinbot_engine.py`, `plant_diagnostic.py`, `garden_journal.py`, les dépendances, `.streamlit`, `assets` et `data`. Utilise `app.py` comme point d’entrée et choisis Python 3.11 dans le service d’hébergement. [Guide Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app)
+
+Le mode léger s’appuie sur `requirements.txt`. Pour une instance avec mT5, installe les dépendances complètes et monte le dossier de poids sur un hébergement disposant de la mémoire nécessaire. Garde les poids volumineux dans un stockage adapté. Renseigne les liens GitHub et Streamlit dans la remise après publication.
+
+## Sources
+
+- Corpus fourni par le membre 1 à partir de [Gardening_Q&A sur Kaggle](https://www.kaggle.com/datasets/gabriellaamorim/gardening-q-and-a). Sa provenance détaillée figure dans `dataset_metadata.json`. Vérifie les conditions du corpus avant une redistribution publique.
+- Les fiches JardinBot sont accompagnées de leur référence [RHS](https://www.rhs.org.uk/) ou [University of Minnesota Extension](https://extension.umn.edu/).
+- Modèle de base [google/mt5-small](https://huggingface.co/google/mt5-small). Traductions du corpus par les modèles [Helsinki-NLP OPUS-MT](https://huggingface.co/Helsinki-NLP).
+- Photo de couverture [laitue cultivée sous serre](https://commons.wikimedia.org/wiki/File:20180927-FPAC-PJK-0248_TONED.jpg) de Preston Keres, USDA, domaine public. Photo de secours [semis de tomate et de basilic](https://commons.wikimedia.org/wiki/File:Tomato_and_basil_plant_seedlings_growing_in_tray.JPG) de Tomwsulcer, CC0.
+
+## Documents d’équipe
+
+Les notebooks sont dans `notebooks/`. Le rapport et les diapositives dans `rapport/` et `soutenance/` documentent la première remise. Le parcours ci-dessus décrit la nouvelle application Atelier.
