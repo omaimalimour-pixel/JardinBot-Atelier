@@ -30,15 +30,32 @@ def evaluate(project, archive):
     if not data or any(row.get("split") != "test" for row in data):
         raise ValueError("L’archive doit contenir le jeu Test du membre 1.")
 
+    scope_path = project / "data" / "evaluation_portee_test.csv"
+    with scope_path.open(newline="", encoding="utf-8-sig") as source:
+        reviewed = {row["original_id"]: row for row in csv.DictReader(source)}
+    allowed_scopes = {"in_scope", "adjacent", "out_of_scope"}
+    identifiers = {row["original_id"] for row in data}
+    if identifiers != set(reviewed):
+        raise ValueError("La relecture de périmètre doit couvrir chaque question d’origine du jeu test.")
+    if any(row.get("scope") not in allowed_scopes for row in reviewed.values()):
+        raise ValueError("Chaque question doit être classée in_scope, adjacent ou out_of_scope.")
+
     engine = Engine(project)
     by_language = {}
+    by_scope = {}
     for row in data:
         selected = by_language.setdefault(row["language"], {"total": 0, "answered": 0, "f1": 0.0})
         selected["total"] += 1
         answer = engine.answer(row["question"], row["language"], mode="retrieval")
+        scope = reviewed[row["original_id"]]["scope"]
+        scoped = by_scope.setdefault(scope, {"total": 0, "answered": 0, "f1": 0.0})
+        scoped["total"] += 1
         if answer.mode == "retrieval":
             selected["answered"] += 1
-            selected["f1"] += lexical_f1(answer.text, row["answer"])
+            score = lexical_f1(answer.text, row["answer"])
+            selected["f1"] += score
+            scoped["answered"] += 1
+            scoped["f1"] += score
     return {
         "mode": "recherche",
         "jeu": "test",
@@ -54,6 +71,21 @@ def evaluate(project, archive):
             }
             for lang, v in sorted(by_language.items())
         ],
+        "par_perimetre": [
+            {
+                "Perimetre": scope,
+                "Questions": values["total"],
+                "Réponses trouvées": values["answered"],
+                "Couverture (%)": round(100 * values["answered"] / values["total"], 1),
+                "F1 mots (%)": round(100 * values["f1"] / values["total"], 1),
+            }
+            for scope, values in sorted(by_scope.items())
+        ],
+        "relecture_perimetre": {
+            "reference": "evaluation_portee_test.csv",
+            "source_de_classification": "Question d’origine en anglais",
+            "limite": "Les catégories adjacent et hors périmètre doivent être confirmées par l’équipe.",
+        },
         "note": "Le F1 compare les mots, y compris les réponses manquantes (score zéro). "
                 "Il ne juge pas la justesse horticole et ne mesure pas mT5.",
     }

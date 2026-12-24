@@ -339,6 +339,22 @@ def evaluation_page(guides, status):
             st.caption("Jeu de test tenu à part. La couverture mesure les questions auxquelles une correspondance a été proposée.")
             st.dataframe(search["par_langue"], hide_index=True, width="stretch")
             st.caption("Le F1 lexical mesure les mots en commun avec la réponse de référence.")
+            if search.get("par_perimetre"):
+                names = {
+                    "in_scope": "Dans le périmètre",
+                    "adjacent": "Sujet connexe",
+                    "out_of_scope": "Hors périmètre",
+                }
+                scoped = [{
+                    "Périmètre": names.get(row.get("Perimetre"), row.get("Perimetre")),
+                    "Questions": row.get("Questions"),
+                    "Réponses trouvées": row.get("Réponses trouvées"),
+                    "Couverture (%)": row.get("Couverture (%)"),
+                    "F1 mots (%)": row.get("F1 mots (%)"),
+                } for row in search["par_perimetre"]]
+                st.subheader("Lecture par périmètre")
+                st.dataframe(scoped, hide_index=True, width="stretch")
+                st.caption("Les questions ont été classées d’après leur sujet. L’équipe devrait confirmer les sujets connexes et hors périmètre.")
 
     audit = read_csv("audit_tokenisation.csv")
     if audit:

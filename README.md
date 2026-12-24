@@ -1,8 +1,10 @@
-# JardinBot Atelier · Application v2
+# Chatbot agricole · JardinBot Atelier
+
+**Conseils généraux sur les cultures, l’irrigation et les maladies des plantes**
 
 Pour la remise, consulte [le tableau de suivi MINI](REMISE_MINI.md).
 
-Ce dépôt réunit l’application JardinBot Atelier, les deux notebooks Colab, le corpus et les documents de remise. Elle utilise le corpus préparé par le membre 1 et accepte le modèle mT5 exporté par le notebook du membre 2. Les conseils sont disponibles en français, anglais, arabe, espagnol et allemand.
+Ce dépôt contient l’application JardinBot Atelier, deux notebooks Colab, les données et les documents de remise. L’application utilise le corpus préparé par le membre 1 et peut charger un modèle mT5 exporté par le notebook du membre 2. Les conseils sont proposés en français, anglais, arabe, espagnol et allemand.
 
 ## Ouvrir l’application sur Windows
 
@@ -31,6 +33,18 @@ L’application démarre en recherche sourcée lorsque les poids de mT5 ne sont 
 | **Qualité** | Parcours les chiffres du corpus et les évaluations de la recherche et de mT5. |
 
 Le carnet reste dans la session en cours. La sauvegarde JSON permet de conserver tes notes et tes actions. Le diagnostic guidé utilise des observations et des règles horticoles. Il affiche des pistes plutôt que des certitudes.
+
+## Lire les résultats du jeu de test
+
+data/evaluation_recherche.json rassemble la couverture et le F1 lexical du mode recherche sur les 90 questions de test, avec un tableau par langue et un tableau par périmètre. Les 90 lignes correspondent à 18 questions d’origine traduites en cinq langues.
+
+La relecture de périmètre dans data/evaluation_portee_test.csv classe chaque question d’origine comme dans le périmètre, connexe ou hors périmètre. La couverture du jeu complet reste la mesure de référence. Le tableau par périmètre aide à voir l’effet des sujets connexes. Les classements proposés sont une première lecture du projet et doivent être confirmés par l’équipe.
+
+Depuis le dossier du projet, la mesure se reproduit avec python evaluer_recherche.py donnees/JardinBot_Membre1_5_langues.zip. L’évaluation concerne la recherche du corpus. Elle ne mesure pas mT5 ni la justesse horticole des conseils. Le jeu de test demeure séparé de l’entraînement.
+
+## Contrôles locaux
+
+Les tests automatisés couvrent les fiches des cinq langues, le refus de questions vides ou trop longues, plusieurs pistes du diagnostic, la fusion d’une sauvegarde du carnet et les cinq rubriques Streamlit. Lance-les avec python -m unittest discover -s tests après installation des dépendances.
 
 ## Entraîner et intégrer mT5
 
