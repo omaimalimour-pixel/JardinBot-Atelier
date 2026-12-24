@@ -16,13 +16,13 @@ class SearchTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.engine = Engine(ROOT)
-        cls.guides = [
-            json.loads(line)
-            for line in (ROOT / "data" / "conseils_jardinage.jsonl")
-            .read_text(encoding="utf-8")
-            .splitlines()
-            if line.strip()
-        ]
+        cls.guides = []
+        for name in ("conseils_jardinage.jsonl", "conseils_extension.jsonl"):
+            cls.guides.extend(
+                json.loads(line)
+                for line in (ROOT / "data" / name).read_text(encoding="utf-8").splitlines()
+                if line.strip()
+            )
 
     def test_exact_guide_is_available_in_every_language(self):
         for language in ("fr", "en", "ar", "es", "de"):
@@ -32,6 +32,21 @@ class SearchTests(unittest.TestCase):
                 self.assertEqual(answer.mode, "retrieval")
                 self.assertTrue(answer.text)
                 self.assertTrue(answer.sources)
+
+    def test_new_topic_routes_to_a_cited_local_guide(self):
+        cases = {
+            "en": "How can I reduce slug damage in my garden?",
+            "fr": "Comment contrôler les mauvaises herbes dans mon jardin ?",
+            "ar": "كيف أتحقق من درجة حموضة تربة الحديقة؟",
+            "es": "¿Cuándo están listas las patatas para cosechar?",
+            "de": "Wie passe ich die Bewässerung an den Jahreszeitenwechsel an?",
+        }
+        for language, question in cases.items():
+            with self.subTest(language=language):
+                answer = self.engine.answer(question, language, "retrieval")
+                self.assertEqual(answer.mode, "retrieval")
+                self.assertEqual(answer.sources[0]["kind"], "guide")
+                self.assertTrue(answer.sources[0]["url"].startswith("https://"))
 
     def test_empty_and_overlong_questions_are_not_searched(self):
         self.assertEqual(self.engine.answer("  ", "fr").mode, "unavailable")

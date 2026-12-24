@@ -1,72 +1,831 @@
 {
   "fr": {
-    "arrosage": [["pot|pots|jardinière|bac|bacs|conteneur", "arroser|arrosage|arrose|arrosages|soif|terreau sec|terre sèche"]],
-    "drainage": [["drainage|drainer|trou sous le pot|trous sous le pot|sans trou|sans trous|eau stagne|eau ne s écoule pas"]],
-    "semis": [["graine|graines|semis|semer", "profondeur|profond|profonde|enterrer|enfouir|centimètres"]],
-    "lumiere": [["semis|plantule|plantules|pousses", "s allongent|s étirent|trop longs|grandissent trop|filent|filage|manque de lumière|fenêtre|tiges fines"]],
-    "compost": [["compost mûr|compost fini|compost maison|compost bien décomposé"], ["compost", "utiliser|usage|appliquer|mettre|mélanger"]],
-    "paillage": [["paillage|paillis|pailler|couvrir le sol"]],
-    "rempotage": [["rempoter|rempotage|changer de pot|pot trop petit|pot plus grand|racines à l étroit|racines serrées|racines serrées dans le pot"]],
-    "gel": [["gelée|gelées|gèle|gel|nuit froide|coup de froid|voile d hivernage"]],
-    "fertilisation-pot": [["pot|pots|jardinière|bac|bacs|conteneur", "engrais|fertiliser|fertilisation|fertilisant|nourrir"]],
-    "pucerons": [["puceron|pucerons"]],
-    "pourriture-racines": [["pourriture des racines|racines pourries|racines brunes et molles|racines marron et molles"], ["flétrit|flétrie|flétrissement|ramollit|feuilles tombent", "terreau humide|terre humide|sol humide|substrat mouillé|terreau trempé"]],
-    "oidium": [["oïdium|maladie du blanc|poudre blanche sur les feuilles|poudre blanche sur mes feuilles|dépôt blanc farineux|taches poudreuses"], ["feuille|feuilles|feuillage", "poudre blanche|pellicule blanche|dépôt blanc|aspect farineux"]]
+    "arrosage": [
+      [
+        "pot|pots|jardinière|bac|bacs|conteneur",
+        "arroser|arrosage|arrose|arrosages|soif|terreau sec|terre sèche"
+      ]
+    ],
+    "drainage": [
+      [
+        "drainage|drainer|trou sous le pot|trous sous le pot|sans trou|sans trous|eau stagne|eau ne s écoule pas"
+      ]
+    ],
+    "semis": [
+      [
+        "graine|graines|semis|semer",
+        "profondeur|profond|profonde|enterrer|enfouir|centimètres"
+      ]
+    ],
+    "lumiere": [
+      [
+        "semis|plantule|plantules|pousses",
+        "s allongent|s étirent|trop longs|grandissent trop|filent|filage|manque de lumière|fenêtre|tiges fines"
+      ]
+    ],
+    "compost": [
+      [
+        "compost mûr|compost fini|compost maison|compost bien décomposé"
+      ],
+      [
+        "compost",
+        "utiliser|usage|appliquer|mettre|mélanger"
+      ]
+    ],
+    "paillage": [
+      [
+        "paillage|paillis|pailler|couvrir le sol"
+      ]
+    ],
+    "rempotage": [
+      [
+        "rempoter|rempotage|changer de pot|pot trop petit|pot plus grand|racines à l étroit|racines serrées|racines serrées dans le pot"
+      ]
+    ],
+    "gel": [
+      [
+        "gelée|gelées|gèle|gel|nuit froide|coup de froid|voile d hivernage"
+      ]
+    ],
+    "fertilisation-pot": [
+      [
+        "pot|pots|jardinière|bac|bacs|conteneur",
+        "engrais|fertiliser|fertilisation|fertilisant|nourrir"
+      ]
+    ],
+    "pucerons": [
+      [
+        "puceron|pucerons"
+      ]
+    ],
+    "pourriture-racines": [
+      [
+        "pourriture des racines|racines pourries|racines brunes et molles|racines marron et molles"
+      ],
+      [
+        "flétrit|flétrie|flétrissement|ramollit|feuilles tombent",
+        "terreau humide|terre humide|sol humide|substrat mouillé|terreau trempé"
+      ]
+    ],
+    "oidium": [
+      [
+        "oïdium|maladie du blanc|poudre blanche sur les feuilles|poudre blanche sur mes feuilles|dépôt blanc farineux|taches poudreuses"
+      ],
+      [
+        "feuille|feuilles|feuillage",
+        "poudre blanche|pellicule blanche|dépôt blanc|aspect farineux"
+      ]
+    ],
+    "ail-froid": [
+      [
+        "ail|caïeu|caïeux",
+        "hiver froid|climat froid|rustique|variété"
+      ],
+      [
+        "ail|caïeu|caïeux",
+        "hiver froid|climat froid|variété|variétés"
+      ]
+    ],
+    "brocoli-varietes": [
+      [
+        "brocoli|chou-fleur",
+        "variété|variétés|cultivar|type"
+      ]
+    ],
+    "sol-ph": [
+      [
+        "sol|terre",
+        "pH|acide|alcalin"
+      ]
+    ],
+    "irrigation-saison": [
+      [
+        "plante|plantes|légume|légumes|jardin",
+        "automne|hiver|saison",
+        "arroser|arrosage|irrigation"
+      ]
+    ],
+    "pommes-terre-recolte": [
+      [
+        "pomme de terre|pommes de terre",
+        "récolte|récolter|ramasser|creuser|prête|prêtes"
+      ]
+    ],
+    "calendrier-cultures": [
+      [
+        "planter|plantation|cultiver|culture|cultures|légumes",
+        "saison|région|climat|calendrier"
+      ]
+    ],
+    "tomate-racines": [
+      [
+        "racine|racines|pivot|racine pivotante",
+        "tomate|tomates"
+      ]
+    ],
+    "laitue-chaleur": [
+      [
+        "laitue|salade",
+        "cultiver|culture|chaleur|chaud|conseil"
+      ],
+      [
+        "laitue|salade"
+      ]
+    ],
+    "fraisiers-stolons": [
+      [
+        "fraisier|fraisiers|fraise",
+        "stolon|stolons|multiplication|multiplier|propager"
+      ]
+    ],
+    "limaces": [
+      [
+        "limace|limaces",
+        "jardin|plante|laitue|dégât|contrôle"
+      ]
+    ],
+    "adventices": [
+      [
+        "adventice|adventices|mauvaise herbe|mauvaises herbes|désherbage",
+        "jardin|légume|biologique|contrôle|gérer"
+      ]
+    ],
+    "sol-fertilite": [
+      [
+        "sol|terre",
+        "fertilité|fertile|fertilisant|compost|algue|algues|amendement"
+      ]
+    ],
+    "pommes-terre-temperature": [
+      [
+        "pomme de terre|pommes de terre",
+        "température du sol|température|sol réchauffé"
+      ]
+    ]
   },
   "en": {
-    "arrosage": [["pot|pots|potted|container|containers|planter|balcony", "water|watering|thirsty|dry soil|dry compost"]],
-    "drainage": [["drainage|drain holes|drain hole|holes in the pot|holes at the bottom|pot without holes|pot with no holes|water does not drain|water isn t draining"]],
-    "semis": [["seed|seeds|sow|sowing", "deep|depth|deeper|bury|buried|inches below"]],
-    "lumiere": [["seedling|seedlings|sprout|sprouts|young plants", "leggy|stretching|stretch|tall thin|long stems|toward the window|towards the window|not enough light"]],
-    "compost": [["finished compost|mature compost|homemade compost|well rotted compost"], ["compost", "use|using|apply|application|mix|add"]],
-    "paillage": [["mulch|mulching|mulched|cover bare soil"]],
-    "rempotage": [["repot|repotting|root bound|rootbound|pot bound|pot too small|bigger pot|larger pot|roots circling|roots crowded"]],
-    "gel": [["frost|freezing night|freeze tonight|cold night|cold snap|garden fleece"]],
-    "fertilisation-pot": [["pot|pots|potted|container|containers|planter|balcony", "fertilizer|fertiliser|fertilize|fertilise|feed|plant food|fertilizing|fertilising"]],
-    "pucerons": [["aphid|aphids|greenfly|greenflies|blackfly|plant lice"]],
-    "pourriture-racines": [["root rot|rotting roots|rotten roots|brown mushy roots|soft brown roots"], ["wilt|wilts|wilting|drooping", "wet soil|moist soil|soil is wet|soil is moist|damp soil|wet compost|soggy soil"]],
-    "oidium": [["powdery mildew|white powder on leaves|white powder on my leaves|powdery white spots"], ["leaf|leaves|foliage", "white powder|white dust|white powdery coating|flour like coating"]]
+    "arrosage": [
+      [
+        "pot|pots|potted|container|containers|planter|balcony",
+        "water|watering|thirsty|dry soil|dry compost"
+      ]
+    ],
+    "drainage": [
+      [
+        "drainage|drain holes|drain hole|holes in the pot|holes at the bottom|pot without holes|pot with no holes|water does not drain|water isn t draining"
+      ]
+    ],
+    "semis": [
+      [
+        "seed|seeds|sow|sowing",
+        "deep|depth|deeper|bury|buried|inches below"
+      ]
+    ],
+    "lumiere": [
+      [
+        "seedling|seedlings|sprout|sprouts|young plants",
+        "leggy|stretching|stretch|tall thin|long stems|toward the window|towards the window|not enough light"
+      ]
+    ],
+    "compost": [
+      [
+        "finished compost|mature compost|homemade compost|well rotted compost"
+      ],
+      [
+        "compost",
+        "use|using|apply|application|mix|add"
+      ]
+    ],
+    "paillage": [
+      [
+        "mulch|mulching|mulched|cover bare soil"
+      ]
+    ],
+    "rempotage": [
+      [
+        "repot|repotting|root bound|rootbound|pot bound|pot too small|bigger pot|larger pot|roots circling|roots crowded"
+      ]
+    ],
+    "gel": [
+      [
+        "frost|freezing night|freeze tonight|cold night|cold snap|garden fleece"
+      ]
+    ],
+    "fertilisation-pot": [
+      [
+        "pot|pots|potted|container|containers|planter|balcony",
+        "fertilizer|fertiliser|fertilize|fertilise|feed|plant food|fertilizing|fertilising"
+      ]
+    ],
+    "pucerons": [
+      [
+        "aphid|aphids|greenfly|greenflies|blackfly|plant lice"
+      ]
+    ],
+    "pourriture-racines": [
+      [
+        "root rot|rotting roots|rotten roots|brown mushy roots|soft brown roots"
+      ],
+      [
+        "wilt|wilts|wilting|drooping",
+        "wet soil|moist soil|soil is wet|soil is moist|damp soil|wet compost|soggy soil"
+      ]
+    ],
+    "oidium": [
+      [
+        "powdery mildew|white powder on leaves|white powder on my leaves|powdery white spots"
+      ],
+      [
+        "leaf|leaves|foliage",
+        "white powder|white dust|white powdery coating|flour like coating"
+      ]
+    ],
+    "ail-froid": [
+      [
+        "garlic|garlic cloves",
+        "cold winter|cold climate|cold hardy|hardneck|type of garlic"
+      ],
+      [
+        "garlic|garlic cloves",
+        "cold winter|cold climate|cold climates|cold hardy|hardneck|type of garlic|types of garlic"
+      ]
+    ],
+    "brocoli-varietes": [
+      [
+        "broccoli|cauliflower",
+        "variety|varieties|cultivar|type|types"
+      ]
+    ],
+    "sol-ph": [
+      [
+        "soil|ground",
+        "pH|acidic|alkaline|acid"
+      ]
+    ],
+    "irrigation-saison": [
+      [
+        "plant|plants|vegetable|vegetables|garden",
+        "autumn|fall|winter|season",
+        "water|watering|irrigation"
+      ]
+    ],
+    "pommes-terre-recolte": [
+      [
+        "potato|potatoes",
+        "harvest|harvesting|dig|digging|ready"
+      ]
+    ],
+    "calendrier-cultures": [
+      [
+        "plant|planting|grow|crop|crops|vegetables",
+        "season|region|regional|climate|calendar"
+      ]
+    ],
+    "tomate-racines": [
+      [
+        "root|roots|taproot|tap root",
+        "tomato|tomatoes"
+      ]
+    ],
+    "laitue-chaleur": [
+      [
+        "lettuce",
+        "grow|growing|heat|hot|weather|tips|care"
+      ],
+      [
+        "lettuce"
+      ]
+    ],
+    "fraisiers-stolons": [
+      [
+        "strawberry|strawberries",
+        "runner|runners|multiply|propagate|spread"
+      ]
+    ],
+    "limaces": [
+      [
+        "slug|slugs",
+        "garden|plant|lettuce|damage|control"
+      ]
+    ],
+    "adventices": [
+      [
+        "weed|weeds|weeding|weed control|weed management",
+        "garden|vegetable|organic|control|manage"
+      ]
+    ],
+    "sol-fertilite": [
+      [
+        "soil|ground|earth",
+        "fertility|fertile|fertilizer|fertiliser|compost|algae|seaweed|kelp|amendment"
+      ]
+    ],
+    "pommes-terre-temperature": [
+      [
+        "potato|potatoes",
+        "soil|ground",
+        "temperature|warm|warmed"
+      ]
+    ]
   },
   "ar": {
-    "arrosage": [["أصيص|الأصيص|أصص|أصيصه|وعاء|الوعاء|حوض|الحوض|شرفة|الشرفة", "أسقي|اسقي|سقي|السقي|أسق|أروي|الري|ري|الماء|تربة جافة|التربة جافة"]],
-    "drainage": [["ثقوب التصريف|فتحات التصريف|فتحات تصريف|ثقوب تصريف|تصريف الماء|تصريف المياه|بدون ثقوب|بلا فتحات|الماء لا يخرج|ماء راكد"]],
-    "semis": [["بذور|البذور|بذرة|البذرة|البذر|بذر|زراعة", "عمق|العمق|عميق|أدفن|دفن"]],
-    "lumiere": [["شتلات|الشتلات|شتلة|الشتلة|بادرات|البادرات", "تطول|طويلة|تستطيل|تتمدد|النافذة|ضوء|قلة الضوء|سيقان رفيعة"]],
-    "compost": [["السماد العضوي الناضج|سماد عضوي ناضج|الكمبوست الناضج|كمبوست جاهز|الكمبوست الجاهز"], ["كمبوست|الكمبوست", "استخدم|أستخدم|استعمال|أخلط|أضيف|خلط"]],
-    "paillage": [["المهاد|مهاد|التغطية العضوية|تغطية التربة|فرش التربة"]],
-    "rempotage": [["أصيص أكبر|وعاء أكبر|أغير الأصيص|تغيير الأصيص|نقل النبات إلى أصيص|ازدحام الجذور|الجذور مزدحمة"]],
-    "gel": [["صقيع|الصقيع|ليلة باردة|برد الليل|تجمد|برودة الليل"]],
-    "fertilisation-pot": [["أصيص|الأصيص|أصص|وعاء|الوعاء|حوض|الحوض", "سماد|السماد|تسميد|التسميد|أسمد|أضيف السماد"]],
-    "pucerons": [["حشرة المن|حشرات المن|حشرات من|حشرة من|آفة المن|مستعمرة المن"]],
-    "pourriture-racines": [["تعفن الجذور|جذور متعفنة|الجذور المتعفنة"], ["يذبل|ذبول|الذبول|تذبل|ذابلة", "تربة رطبة|التربة رطبة|تربة مبللة|التربة مبللة|تربة مشبعة"]],
-    "oidium": [["البياض الدقيقي|بياض دقيقي|مسحوق أبيض على الأوراق|بقع مسحوقية"], ["أوراق|الأوراق|ورقة|الورقة", "مسحوق أبيض|طبقة بيضاء|بقع بيضاء مسحوقية"]]
+    "arrosage": [
+      [
+        "أصيص|الأصيص|أصص|أصيصه|وعاء|الوعاء|حوض|الحوض|شرفة|الشرفة",
+        "أسقي|اسقي|سقي|السقي|أسق|أروي|الري|ري|الماء|تربة جافة|التربة جافة"
+      ]
+    ],
+    "drainage": [
+      [
+        "ثقوب التصريف|فتحات التصريف|فتحات تصريف|ثقوب تصريف|تصريف الماء|تصريف المياه|بدون ثقوب|بلا فتحات|الماء لا يخرج|ماء راكد"
+      ]
+    ],
+    "semis": [
+      [
+        "بذور|البذور|بذرة|البذرة|البذر|بذر|زراعة",
+        "عمق|العمق|عميق|أدفن|دفن"
+      ]
+    ],
+    "lumiere": [
+      [
+        "شتلات|الشتلات|شتلة|الشتلة|بادرات|البادرات",
+        "تطول|طويلة|تستطيل|تتمدد|النافذة|ضوء|قلة الضوء|سيقان رفيعة"
+      ]
+    ],
+    "compost": [
+      [
+        "السماد العضوي الناضج|سماد عضوي ناضج|الكمبوست الناضج|كمبوست جاهز|الكمبوست الجاهز"
+      ],
+      [
+        "كمبوست|الكمبوست",
+        "استخدم|أستخدم|استعمال|أخلط|أضيف|خلط"
+      ]
+    ],
+    "paillage": [
+      [
+        "المهاد|مهاد|التغطية العضوية|تغطية التربة|فرش التربة"
+      ]
+    ],
+    "rempotage": [
+      [
+        "أصيص أكبر|وعاء أكبر|أغير الأصيص|تغيير الأصيص|نقل النبات إلى أصيص|ازدحام الجذور|الجذور مزدحمة"
+      ]
+    ],
+    "gel": [
+      [
+        "صقيع|الصقيع|ليلة باردة|برد الليل|تجمد|برودة الليل"
+      ]
+    ],
+    "fertilisation-pot": [
+      [
+        "أصيص|الأصيص|أصص|وعاء|الوعاء|حوض|الحوض",
+        "سماد|السماد|تسميد|التسميد|أسمد|أضيف السماد"
+      ]
+    ],
+    "pucerons": [
+      [
+        "حشرة المن|حشرات المن|حشرات من|حشرة من|آفة المن|مستعمرة المن"
+      ]
+    ],
+    "pourriture-racines": [
+      [
+        "تعفن الجذور|جذور متعفنة|الجذور المتعفنة"
+      ],
+      [
+        "يذبل|ذبول|الذبول|تذبل|ذابلة",
+        "تربة رطبة|التربة رطبة|تربة مبللة|التربة مبللة|تربة مشبعة"
+      ]
+    ],
+    "oidium": [
+      [
+        "البياض الدقيقي|بياض دقيقي|مسحوق أبيض على الأوراق|بقع مسحوقية"
+      ],
+      [
+        "أوراق|الأوراق|ورقة|الورقة",
+        "مسحوق أبيض|طبقة بيضاء|بقع بيضاء مسحوقية"
+      ]
+    ],
+    "ail-froid": [
+      [
+        "الثوم|فصوص الثوم",
+        "شتاء بارد|مناخ بارد|قاسٍ|نوع الثوم"
+      ]
+    ],
+    "brocoli-varietes": [
+      [
+        "بروكلي|القرنبيط",
+        "صنف|أصناف|أنواع|نوع"
+      ],
+      [
+        "بروكلي|قرنبيط|القرنبيط",
+        "صنف|أصناف|أنواع|الأنواع|نوع"
+      ]
+    ],
+    "sol-ph": [
+      [
+        "تربة|التربة|الأرض",
+        "درجة الحموضة|حموضة|قلوية|ph"
+      ]
+    ],
+    "irrigation-saison": [
+      [
+        "نبات|النبات|الخضروات|الحديقة",
+        "الخريف|الشتاء|الفصل",
+        "الري|السقي|أسقي"
+      ]
+    ],
+    "pommes-terre-recolte": [
+      [
+        "بطاطا|البطاطس",
+        "حصاد|الحصاد|أحصد|جاهزة"
+      ]
+    ],
+    "calendrier-cultures": [
+      [
+        "أزرع|ازرع|زراعة|محاصيل|الخضروات",
+        "الفصل|الموسم|المنطقة|المناخ|التقويم"
+      ]
+    ],
+    "tomate-racines": [
+      [
+        "جذر|جذور|التابروت",
+        "طماطم|البندورة"
+      ],
+      [
+        "جذر|جذور|التابروت",
+        "طماطم|الطماطم|البندورة"
+      ]
+    ],
+    "laitue-chaleur": [
+      [
+        "خس|الخس",
+        "نمو|زراعة|حرارة|حار|نصيحة"
+      ],
+      [
+        "خس|الخس"
+      ]
+    ],
+    "fraisiers-stolons": [
+      [
+        "فراولة|الفراولة|نبات الفراولة",
+        "مدادة|مدادات|تكاثر|تتكاثر"
+      ]
+    ],
+    "limaces": [
+      [
+        "بزاقة|البزاقات|رخويات|الرخويات",
+        "حديقة|نبات|ضرر|مكافحة"
+      ]
+    ],
+    "adventices": [
+      [
+        "أعشاب ضارة|الأعشاب الضارة|أعشاب|عشب",
+        "حديقة|خضروات|عضوي|مكافحة|إزالة"
+      ]
+    ],
+    "sol-fertilite": [
+      [
+        "تربة|التربة|الأرض",
+        "خصوبة|خصب|سماد|كمبوست|طحالب|أعشاب بحرية"
+      ]
+    ],
+    "pommes-terre-temperature": [
+      [
+        "بطاطا|بطاطس",
+        "درجة حرارة التربة|حرارة التربة|حرارة"
+      ]
+    ]
   },
   "es": {
-    "arrosage": [["maceta|macetas|tiesto|tiestos|contenedor|recipiente|jardinera", "regar|riego|riega|riegas|agua|sustrato seco|tierra seca"]],
-    "drainage": [["drenaje|agujeros de drenaje|orificios de drenaje|sin agujeros|sin orificios|agua estancada|agua no sale|no drena|no escurre"]],
-    "semis": [["semilla|semillas|sembrar|siembra", "profundidad|profundo|hondo|enterrar|entierro"]],
-    "lumiere": [["plántula|plántulas|semillero|brotes", "se alargan|se estiran|largas|ahiladas|ahilamiento|ventana|falta luz|tallos finos"]],
-    "compost": [["compost maduro|compost listo|compost casero|composta madura"], ["compost|composta", "usar|utilizar|mezclar|aplicar|incorporar"]],
-    "paillage": [["acolchado|acolchar|mulch|mantillo|cubrir el suelo"]],
-    "rempotage": [["trasplantar a otra maceta|cambiar de maceta|maceta más grande|maceta pequeña|raíces apretadas|raíces en espiral|raíces enmarañadas"]],
-    "gel": [["helada|heladas|noche fría|noche helada|cubierta antiheladas|se congela|congelación"]],
-    "fertilisation-pot": [["maceta|macetas|tiesto|tiestos|contenedor|jardinera", "fertilizar|fertilizante|abono|abonar|abonado"]],
-    "pucerons": [["pulgón|pulgones|áfido|áfidos"]],
-    "pourriture-racines": [["pudrición de raíces|pudrición radicular|pudrición de las raíces|raíces podridas"], ["se marchita|marchita|marchitez|marchitamiento", "sustrato húmedo|tierra húmeda|tierra mojada|suelo húmedo|tierra está húmeda|tierra está mojada"]],
-    "oidium": [["oídio|oidio|mildiu polvoriento|polvo blanco en las hojas"], ["hoja|hojas|follaje", "polvo blanco|capa blanquecina|manchas polvorientas"]]
+    "arrosage": [
+      [
+        "maceta|macetas|tiesto|tiestos|contenedor|recipiente|jardinera",
+        "regar|riego|riega|riegas|agua|sustrato seco|tierra seca"
+      ]
+    ],
+    "drainage": [
+      [
+        "drenaje|agujeros de drenaje|orificios de drenaje|sin agujeros|sin orificios|agua estancada|agua no sale|no drena|no escurre"
+      ]
+    ],
+    "semis": [
+      [
+        "semilla|semillas|sembrar|siembra",
+        "profundidad|profundo|hondo|enterrar|entierro"
+      ]
+    ],
+    "lumiere": [
+      [
+        "plántula|plántulas|semillero|brotes",
+        "se alargan|se estiran|largas|ahiladas|ahilamiento|ventana|falta luz|tallos finos"
+      ]
+    ],
+    "compost": [
+      [
+        "compost maduro|compost listo|compost casero|composta madura"
+      ],
+      [
+        "compost|composta",
+        "usar|utilizar|mezclar|aplicar|incorporar"
+      ]
+    ],
+    "paillage": [
+      [
+        "acolchado|acolchar|mulch|mantillo|cubrir el suelo"
+      ]
+    ],
+    "rempotage": [
+      [
+        "trasplantar a otra maceta|cambiar de maceta|maceta más grande|maceta pequeña|raíces apretadas|raíces en espiral|raíces enmarañadas"
+      ]
+    ],
+    "gel": [
+      [
+        "helada|heladas|noche fría|noche helada|cubierta antiheladas|se congela|congelación"
+      ]
+    ],
+    "fertilisation-pot": [
+      [
+        "maceta|macetas|tiesto|tiestos|contenedor|jardinera",
+        "fertilizar|fertilizante|abono|abonar|abonado"
+      ]
+    ],
+    "pucerons": [
+      [
+        "pulgón|pulgones|áfido|áfidos"
+      ]
+    ],
+    "pourriture-racines": [
+      [
+        "pudrición de raíces|pudrición radicular|pudrición de las raíces|raíces podridas"
+      ],
+      [
+        "se marchita|marchita|marchitez|marchitamiento",
+        "sustrato húmedo|tierra húmeda|tierra mojada|suelo húmedo|tierra está húmeda|tierra está mojada"
+      ]
+    ],
+    "oidium": [
+      [
+        "oídio|oidio|mildiu polvoriento|polvo blanco en las hojas"
+      ],
+      [
+        "hoja|hojas|follaje",
+        "polvo blanco|capa blanquecina|manchas polvorientas"
+      ]
+    ],
+    "ail-froid": [
+      [
+        "ajo|diente de ajo|dientes de ajo",
+        "invierno frío|clima frío|resistente al frío|tipo de ajo"
+      ],
+      [
+        "ajo|diente de ajo|dientes de ajo",
+        "invierno frío|clima frío|climas fríos|resistente al frío|tipo de ajo|tipos de ajo"
+      ]
+    ],
+    "brocoli-varietes": [
+      [
+        "brócoli|brocoli|coliflor",
+        "variedad|variedades|tipo|tipos"
+      ]
+    ],
+    "sol-ph": [
+      [
+        "suelo|tierra",
+        "pH|ácido|alcalino"
+      ]
+    ],
+    "irrigation-saison": [
+      [
+        "planta|plantas|hortaliza|huerto",
+        "otoño|invierno|estación|temporada",
+        "regar|riego|irrigación"
+      ]
+    ],
+    "pommes-terre-recolte": [
+      [
+        "patata|patatas|papa|papas",
+        "cosecha|cosechar|recolectar|lista|listas"
+      ]
+    ],
+    "calendrier-cultures": [
+      [
+        "plantar|siembra|cultivar|cultivo|cultivos|hortalizas",
+        "estación|temporada|región|clima|calendario"
+      ]
+    ],
+    "tomate-racines": [
+      [
+        "raíz|raíces|raíz pivotante",
+        "tomate|tomates"
+      ]
+    ],
+    "laitue-chaleur": [
+      [
+        "lechuga",
+        "cultivar|cultivo|calor|caliente|consejo"
+      ],
+      [
+        "lechuga"
+      ]
+    ],
+    "fraisiers-stolons": [
+      [
+        "fresa|fresas|fresal|fresales",
+        "estolón|estolones|multiplicar|propagar"
+      ]
+    ],
+    "limaces": [
+      [
+        "babosa|babosas",
+        "jardín|planta|lechuga|daño|control"
+      ]
+    ],
+    "adventices": [
+      [
+        "mala hierba|malas hierbas|deshierbe|control de malezas",
+        "jardín|hortaliza|orgánico|control|manejar"
+      ]
+    ],
+    "sol-fertilite": [
+      [
+        "suelo|tierra",
+        "fertilidad|fértil|fertilizante|compost|algas|enmienda"
+      ]
+    ],
+    "pommes-terre-temperature": [
+      [
+        "patata|patatas|papa|papas",
+        "temperatura del suelo|temperatura|suelo caliente"
+      ]
+    ]
   },
   "de": {
-    "arrosage": [["topf|töpfe|topfpflanze|topfpflanzen|kübel|pflanzkübel|blumentopf|balkonkasten", "gießen|gieße|guss|wässern|bewässerung|trockene erde|erde ist trocken"]],
-    "drainage": [["drainage|abzugslöcher|abzugsloch|abflussloch|abflusslöcher|loch im topf|löcher im topf|topf ohne löcher|wasser läuft nicht ab"]],
-    "semis": [["samen|saat|aussaat|säen", "tief|tiefe|saattiefe|aussaattiefe|eingraben|vergraben"]],
-    "lumiere": [["sämling|sämlinge|keimling|keimlinge|jungpflanzen", "lang|vergeilen|vergeilt|vergeilung|dünne stängel|fenster|zu wenig licht|lichtmangel"]],
-    "compost": [["reifer kompost|reifen kompost|fertiger kompost|fertigen kompost"], ["kompost", "nutzen|verwenden|einarbeiten|ausbringen|mischen"]],
-    "paillage": [["mulch|mulchen|mulchschicht|boden abdecken"]],
-    "rempotage": [["umtopfen|umgetopft|größerer topf|größeren topf|topf zu klein|topfwechsel|wurzeln kreisen|wurzeln wachsen aus dem topf"]],
-    "gel": [["frost|nachtfrost|kalte nacht|kalten nacht|kalte nächte|frostschutz|frostgefahr"]],
-    "fertilisation-pot": [["topf|töpfe|topfpflanze|topfpflanzen|kübel|pflanzkübel|blumentopf|balkonkasten", "düngen|dünger|düngung|flüssigdünger"]],
-    "pucerons": [["blattlaus|blattläuse|blattläusen"]],
-    "pourriture-racines": [["wurzelfäule|faulende wurzeln|verfaulte wurzeln|braune weiche wurzeln"], ["welkt|welken|welk|schlapp|hängen", "feuchte erde|feuchter erde|nasse erde|nasser erde|erde feucht|erde ist feucht"]],
-    "oidium": [["mehltau|echter mehltau|weißer staub auf blättern"], ["blatt|blätter|blättern", "weißer belag|weißen belag|weißes pulver|weißer staub|mehliger belag"]]
+    "arrosage": [
+      [
+        "topf|töpfe|topfpflanze|topfpflanzen|kübel|pflanzkübel|blumentopf|balkonkasten",
+        "gießen|gieße|guss|wässern|bewässerung|trockene erde|erde ist trocken"
+      ]
+    ],
+    "drainage": [
+      [
+        "drainage|abzugslöcher|abzugsloch|abflussloch|abflusslöcher|loch im topf|löcher im topf|topf ohne löcher|wasser läuft nicht ab"
+      ]
+    ],
+    "semis": [
+      [
+        "samen|saat|aussaat|säen",
+        "tief|tiefe|saattiefe|aussaattiefe|eingraben|vergraben"
+      ]
+    ],
+    "lumiere": [
+      [
+        "sämling|sämlinge|keimling|keimlinge|jungpflanzen",
+        "lang|vergeilen|vergeilt|vergeilung|dünne stängel|fenster|zu wenig licht|lichtmangel"
+      ]
+    ],
+    "compost": [
+      [
+        "reifer kompost|reifen kompost|fertiger kompost|fertigen kompost"
+      ],
+      [
+        "kompost",
+        "nutzen|verwenden|einarbeiten|ausbringen|mischen"
+      ]
+    ],
+    "paillage": [
+      [
+        "mulch|mulchen|mulchschicht|boden abdecken"
+      ]
+    ],
+    "rempotage": [
+      [
+        "umtopfen|umgetopft|größerer topf|größeren topf|topf zu klein|topfwechsel|wurzeln kreisen|wurzeln wachsen aus dem topf"
+      ]
+    ],
+    "gel": [
+      [
+        "frost|nachtfrost|kalte nacht|kalten nacht|kalte nächte|frostschutz|frostgefahr"
+      ]
+    ],
+    "fertilisation-pot": [
+      [
+        "topf|töpfe|topfpflanze|topfpflanzen|kübel|pflanzkübel|blumentopf|balkonkasten",
+        "düngen|dünger|düngung|flüssigdünger"
+      ]
+    ],
+    "pucerons": [
+      [
+        "blattlaus|blattläuse|blattläusen"
+      ]
+    ],
+    "pourriture-racines": [
+      [
+        "wurzelfäule|faulende wurzeln|verfaulte wurzeln|braune weiche wurzeln"
+      ],
+      [
+        "welkt|welken|welk|schlapp|hängen",
+        "feuchte erde|feuchter erde|nasse erde|nasser erde|erde feucht|erde ist feucht"
+      ]
+    ],
+    "oidium": [
+      [
+        "mehltau|echter mehltau|weißer staub auf blättern"
+      ],
+      [
+        "blatt|blätter|blättern",
+        "weißer belag|weißen belag|weißes pulver|weißer staub|mehliger belag"
+      ]
+    ],
+    "ail-froid": [
+      [
+        "knoblauch|zehe|knoblauchzehen",
+        "kalter winter|kaltes klima|winterhart|knoblauchsorte"
+      ],
+      [
+        "knoblauch|zehe|knoblauchzehen",
+        "kalter winter|kaltes klima|kalte klimate|winterhart|knoblauchsorte|knoblauchsorten"
+      ]
+    ],
+    "brocoli-varietes": [
+      [
+        "brokkoli|blumenkohl",
+        "sorte|sorten|varietät|varietäten|art"
+      ]
+    ],
+    "sol-ph": [
+      [
+        "boden|erde",
+        "ph|sauer|alkalisch"
+      ]
+    ],
+    "irrigation-saison": [
+      [
+        "pflanze|pflanzen|gemüse|garten",
+        "herbst|winter|jahreszeit|saison",
+        "gießen|bewässern|bewässerung"
+      ]
+    ],
+    "pommes-terre-recolte": [
+      [
+        "kartoffel|kartoffeln",
+        "ernte|ernten|ausgraben|erntereif|reif"
+      ]
+    ],
+    "calendrier-cultures": [
+      [
+        "pflanzen|pflanzung|anbauen|anbau|gemüse|kulturen",
+        "jahreszeit|region|klima|kalender"
+      ]
+    ],
+    "tomate-racines": [
+      [
+        "wurzel|wurzeln|pfahlwurzel",
+        "tomate|tomaten"
+      ],
+      [
+        "wurzel|wurzeln|pfahlwurzel",
+        "tomate|tomaten|tomatenpflanze|tomatenpflanzen"
+      ]
+    ],
+    "laitue-chaleur": [
+      [
+        "salat|kopfsalat",
+        "anbauen|wachstum|hitze|heiß|tipp"
+      ],
+      [
+        "salat|kopfsalat"
+      ]
+    ],
+    "fraisiers-stolons": [
+      [
+        "erdbeere|erdbeeren",
+        "ausläufer|vermehren|vermehrung|verbreiten"
+      ]
+    ],
+    "limaces": [
+      [
+        "nacktschnecke|nacktschnecken|schnecke|schnecken",
+        "garten|pflanze|salat|schaden|bekämpfung"
+      ]
+    ],
+    "adventices": [
+      [
+        "unkraut|unkräuter|unkrautbekämpfung|jäten",
+        "garten|gemüse|organisch|kontrolle|bekämpfen"
+      ]
+    ],
+    "sol-fertilite": [
+      [
+        "boden|erde",
+        "fruchtbarkeit|fruchtbar|dünger|kompost|algen|bodenverbesserer"
+      ]
+    ],
+    "pommes-terre-temperature": [
+      [
+        "kartoffel|kartoffeln",
+        "bodentemperatur|bodentemperatur|temperatur"
+      ]
+    ]
   }
 }

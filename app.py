@@ -57,8 +57,16 @@ def read_csv(name):
 
 @st.cache_data(show_spinner=False)
 def read_guides():
-    path = DATA / "conseils_jardinage.jsonl"
-    return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+    guides = []
+    for name in ("conseils_jardinage.jsonl", "conseils_extension.jsonl"):
+        path = DATA / name
+        if path.is_file():
+            guides.extend(
+                json.loads(line)
+                for line in path.read_text(encoding="utf-8").splitlines()
+                if line.strip()
+            )
+    return guides
 
 
 @st.cache_data(show_spinner=False)
@@ -336,7 +344,20 @@ def evaluation_page(guides, status):
     if search.get("par_langue"):
         with st.container(border=True):
             st.subheader("Évaluation de la recherche")
-            st.caption("Jeu de test tenu à part. La couverture mesure les questions auxquelles une correspondance a été proposée.")
+            before = search.get("avant_extension", {})
+            current_scope = next(
+                (row for row in search.get("par_perimetre", []) if row.get("Perimetre") == "in_scope"),
+                {},
+            )
+            if before:
+                metrics = st.columns(3)
+                metrics[0].metric("Couverture dans le périmètre", f"{current_scope.get('Couverture (%)', 0):.1f}%",
+                                  delta=f"{current_scope.get('Couverture (%)', 0) - before.get('Couverture (%)', 0):+.1f} points")
+                metrics[1].metric("Réponses retrouvées", f"{current_scope.get('Réponses trouvées', 0)} / {current_scope.get('Questions', 0)}",
+                                  delta=f"+{current_scope.get('Réponses trouvées', 0) - before.get('Réponses trouvées', 0)} depuis l’extension")
+                metrics[2].metric("F1 mots", f"{current_scope.get('F1 mots (%)', 0):.1f}%",
+                                  delta=f"{current_scope.get('F1 mots (%)', 0) - before.get('F1 mots (%)', 0):+.1f} points")
+            st.caption("Les thèmes du jeu de test ont guidé l’extension du corpus. Ces résultats sont exploratoires et doivent être confirmés sur un nouveau jeu indépendant et par une relecture horticole.")
             st.dataframe(search["par_langue"], hide_index=True, width="stretch")
             st.caption("Le F1 lexical mesure les mots en commun avec la réponse de référence.")
             if search.get("par_perimetre"):

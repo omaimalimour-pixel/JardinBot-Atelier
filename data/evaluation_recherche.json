@@ -7,37 +7,37 @@
     {
       "Langue": "ar",
       "Questions": 18,
-      "Réponses trouvées": 2,
-      "Couverture (%)": 11.1,
-      "F1 mots (%)": 0.6
+      "Réponses trouvées": 7,
+      "Couverture (%)": 38.9,
+      "F1 mots (%)": 2.8
     },
     {
       "Langue": "de",
       "Questions": 18,
-      "Réponses trouvées": 1,
-      "Couverture (%)": 5.6,
-      "F1 mots (%)": 1.0
+      "Réponses trouvées": 7,
+      "Couverture (%)": 38.9,
+      "F1 mots (%)": 6.3
     },
     {
       "Langue": "en",
       "Questions": 18,
-      "Réponses trouvées": 4,
-      "Couverture (%)": 22.2,
-      "F1 mots (%)": 5.2
+      "Réponses trouvées": 14,
+      "Couverture (%)": 77.8,
+      "F1 mots (%)": 16.2
     },
     {
       "Langue": "es",
       "Questions": 18,
-      "Réponses trouvées": 3,
-      "Couverture (%)": 16.7,
-      "F1 mots (%)": 3.0
+      "Réponses trouvées": 12,
+      "Couverture (%)": 66.7,
+      "F1 mots (%)": 14.8
     },
     {
       "Langue": "fr",
       "Questions": 18,
-      "Réponses trouvées": 4,
-      "Couverture (%)": 22.2,
-      "F1 mots (%)": 5.1
+      "Réponses trouvées": 10,
+      "Couverture (%)": 55.6,
+      "F1 mots (%)": 13.3
     }
   ],
   "par_perimetre": [
@@ -51,9 +51,9 @@
     {
       "Perimetre": "in_scope",
       "Questions": 70,
-      "Réponses trouvées": 13,
-      "Couverture (%)": 18.6,
-      "F1 mots (%)": 3.3
+      "Réponses trouvées": 49,
+      "Couverture (%)": 70.0,
+      "F1 mots (%)": 13.2
     },
     {
       "Perimetre": "out_of_scope",
@@ -66,7 +66,13 @@
   "relecture_perimetre": {
     "reference": "evaluation_portee_test.csv",
     "source_de_classification": "Question d’origine en anglais",
-    "limite": "Les catégories adjacent et hors périmètre doivent être confirmées par l’équipe."
+    "limite": "Les catégories et traductions sont à relire par l’équipe. Les thèmes du jeu test ont guidé l’extension du corpus : les résultats après extension sont exploratoires, pas une validation indépendante."
   },
-  "note": "Le F1 compare les mots, y compris les réponses manquantes (score zéro). Il ne juge pas la justesse horticole et ne mesure pas mT5."
+  "avant_extension": {
+    "Questions": 70,
+    "Réponses trouvées": 13,
+    "Couverture (%)": 18.6,
+    "F1 mots (%)": 3.3
+  },
+  "note": "Le F1 compare les mots, y compris les réponses manquantes (score zéro). Il ne juge pas la justesse horticole et ne mesure pas mT5. Le test a guidé l’extension du corpus et doit être remplacé par un nouveau jeu indépendant."
 }

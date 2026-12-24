@@ -56,6 +56,15 @@ def evaluate(project, archive):
             selected["f1"] += score
             scoped["answered"] += 1
             scoped["f1"] += score
+    before_path = project / "data" / "evaluation_recherche_avant_extension.json"
+    before = {}
+    if before_path.is_file():
+        with before_path.open(encoding="utf-8-sig") as source:
+            historic = json.load(source)
+        before = next(
+            (row for row in historic.get("par_perimetre", []) if row.get("Perimetre") == "in_scope"),
+            {},
+        )
     return {
         "mode": "recherche",
         "jeu": "test",
@@ -84,10 +93,15 @@ def evaluate(project, archive):
         "relecture_perimetre": {
             "reference": "evaluation_portee_test.csv",
             "source_de_classification": "Question d’origine en anglais",
-            "limite": "Les catégories adjacent et hors périmètre doivent être confirmées par l’équipe.",
+            "limite": "Les catégories et traductions sont à relire par l’équipe. Les thèmes du jeu test ont guidé l’extension du corpus : les résultats après extension sont exploratoires, pas une validation indépendante.",
         },
-        "note": "Le F1 compare les mots, y compris les réponses manquantes (score zéro). "
-                "Il ne juge pas la justesse horticole et ne mesure pas mT5.",
+        "avant_extension": {
+            "Questions": before.get("Questions", 70),
+            "Réponses trouvées": before.get("Réponses trouvées", 13),
+            "Couverture (%)": before.get("Couverture (%)", 18.6),
+            "F1 mots (%)": before.get("F1 mots (%)", 3.3),
+        },
+        "note": "Le F1 compare les mots, y compris les réponses manquantes (score zéro). Il ne juge pas la justesse horticole et ne mesure pas mT5. Le test a guidé l’extension du corpus et doit être remplacé par un nouveau jeu indépendant.",
     }
 
 

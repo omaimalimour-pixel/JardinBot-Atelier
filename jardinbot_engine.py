@@ -248,7 +248,8 @@ class _Corpus:
         self.errors: list[str] = []
         seen: set[tuple[str, str]] = set()
         curated_paths = [directory / name for name in (
-            "conseils_jardinage.jsonl", "guide_jardinbot.jsonl", "demo_faq.jsonl",
+            "conseils_jardinage.jsonl", "conseils_extension.jsonl",
+            "guide_jardinbot.jsonl", "demo_faq.jsonl",
         ) if (directory / name).is_file()]
         for path in curated_paths:
             try:
