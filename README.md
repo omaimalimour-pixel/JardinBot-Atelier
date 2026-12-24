@@ -1,5 +1,7 @@
 # JardinBot Atelier · Application v2
 
+Pour la remise, consulte [le tableau de suivi MINI](REMISE_MINI.md).
+
 Ce dépôt réunit l’application JardinBot Atelier, les deux notebooks Colab, le corpus et les documents de remise. Elle utilise le corpus préparé par le membre 1 et accepte le modèle mT5 exporté par le notebook du membre 2. Les conseils sont disponibles en français, anglais, arabe, espagnol et allemand.
 
 ## Ouvrir l’application sur Windows
