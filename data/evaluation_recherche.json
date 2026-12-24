@@ -40,5 +40,33 @@
       "F1 mots (%)": 5.1
     }
   ],
+  "par_perimetre": [
+    {
+      "Perimetre": "adjacent",
+      "Questions": 10,
+      "Réponses trouvées": 1,
+      "Couverture (%)": 10.0,
+      "F1 mots (%)": 3.8
+    },
+    {
+      "Perimetre": "in_scope",
+      "Questions": 70,
+      "Réponses trouvées": 13,
+      "Couverture (%)": 18.6,
+      "F1 mots (%)": 3.3
+    },
+    {
+      "Perimetre": "out_of_scope",
+      "Questions": 10,
+      "Réponses trouvées": 0,
+      "Couverture (%)": 0.0,
+      "F1 mots (%)": 0.0
+    }
+  ],
+  "relecture_perimetre": {
+    "reference": "evaluation_portee_test.csv",
+    "source_de_classification": "Question d’origine en anglais",
+    "limite": "Les catégories adjacent et hors périmètre doivent être confirmées par l’équipe."
+  },
   "note": "Le F1 compare les mots, y compris les réponses manquantes (score zéro). Il ne juge pas la justesse horticole et ne mesure pas mT5."
 }
