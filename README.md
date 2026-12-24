@@ -20,7 +20,7 @@ py -3.11 -m venv .venv
 .\.venv\Scripts\python.exe -m streamlit run app.py --server.address localhost
 ```
 
-L’application démarre en recherche sourcée lorsque les poids de mT5 ne sont pas installés. Elle reconnaît des reformulations courantes, cherche une réponse dans les fiches ou le corpus d’entraînement de la langue choisie, affiche la source et propose des questions proches si la demande manque de précision.
+L’application démarre en recherche sourcée lorsque les poids de mT5 ne sont pas installés. Elle reconnaît des formulations courantes, cherche dans les fiches sourcées et le corpus d’entraînement de la langue choisie, affiche la source et propose des questions proches si la demande manque de précision. Les nouvelles fiches horticoles sont dans `data/conseils_extension.jsonl`.
 
 ## Parcours de démonstration
 
@@ -36,11 +36,11 @@ Le carnet reste dans la session en cours. La sauvegarde JSON permet de conserver
 
 ## Lire les résultats du jeu de test
 
-data/evaluation_recherche.json rassemble la couverture et le F1 lexical du mode recherche sur les 90 questions de test, avec un tableau par langue et un tableau par périmètre. Les 90 lignes correspondent à 18 questions d’origine traduites en cinq langues.
+data/evaluation_recherche.json rassemble la couverture et le F1 lexical du mode recherche sur les 90 questions, avec un tableau par langue et par périmètre. Les 90 lignes correspondent à 18 questions d’origine traduites en cinq langues. Après l’ajout de 65 fiches sourcées dans `data/conseils_extension.jsonl`, la recherche retrouve 49 réponses sur les 70 questions classées dans le périmètre (70,0 %; F1 lexical moyen 13,2 %), contre 13 (18,6 %; 3,3 %) avant l’extension.
 
-La relecture de périmètre dans data/evaluation_portee_test.csv classe chaque question d’origine comme dans le périmètre, connexe ou hors périmètre. La couverture du jeu complet reste la mesure de référence. Le tableau par périmètre aide à voir l’effet des sujets connexes. Les classements proposés sont une première lecture du projet et doivent être confirmés par l’équipe.
+La relecture dans data/evaluation_portee_test.csv classe les 18 questions d’origine comme dans le périmètre, connexes ou hors périmètre. Les thèmes du jeu test ont ensuite orienté l’extension des fiches. Les chiffres après extension sont donc exploratoires et ne remplacent pas un nouveau jeu de test indépendant. Les catégories, réponses et traductions sont à relire en équipe; le F1 lexical ne juge pas la justesse horticole.
 
-Depuis le dossier du projet, la mesure se reproduit avec python evaluer_recherche.py donnees/JardinBot_Membre1_5_langues.zip. L’évaluation concerne la recherche du corpus. Elle ne mesure pas mT5 ni la justesse horticole des conseils. Le jeu de test demeure séparé de l’entraînement.
+Depuis le dossier du projet, la mesure se reproduit avec python evaluer_recherche.py donnees/JardinBot_Membre1_5_langues.zip. Elle concerne la recherche du corpus et ne mesure ni mT5 ni la justesse horticole des conseils. Le fichier `data/evaluation_recherche_avant_extension.json` conserve le point de comparaison initial.
 
 ## Contrôles locaux
 
@@ -67,7 +67,7 @@ Le mode léger s’appuie sur `requirements.txt`. Pour une instance avec mT5, in
 ## Sources
 
 - Corpus fourni par le membre 1 à partir de [Gardening_Q&A sur Kaggle](https://www.kaggle.com/datasets/gabriellaamorim/gardening-q-and-a). Sa provenance détaillée figure dans `dataset_metadata.json`. Vérifie les conditions du corpus avant une redistribution publique.
-- Les fiches JardinBot sont accompagnées de leur référence [RHS](https://www.rhs.org.uk/) ou [University of Minnesota Extension](https://extension.umn.edu/).
+- Les fiches JardinBot sont accompagnées de leur référence [RHS](https://www.rhs.org.uk/), [University of Minnesota Extension](https://extension.umn.edu/) ou [Oregon State University Extension](https://extension.oregonstate.edu/). Les formulations traduites doivent être relues avant une publication destinée au public.
 - Modèle de base [google/mt5-small](https://huggingface.co/google/mt5-small). Traductions du corpus par les modèles [Helsinki-NLP OPUS-MT](https://huggingface.co/Helsinki-NLP).
 - Photo de couverture [laitue cultivée sous serre](https://commons.wikimedia.org/wiki/File:20180927-FPAC-PJK-0248_TONED.jpg) de Preston Keres, USDA, domaine public. Photo de secours [semis de tomate et de basilic](https://commons.wikimedia.org/wiki/File:Tomato_and_basil_plant_seedlings_growing_in_tray.JPG) de Tomwsulcer, CC0.
 
