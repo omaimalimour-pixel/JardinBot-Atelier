@@ -73,4 +73,4 @@ Le mode léger s’appuie sur `requirements.txt`. Pour une instance avec mT5, in
 
 ## Documents d’équipe
 
-Les notebooks sont dans `notebooks/`. Le rapport et les diapositives dans `rapport/` et `soutenance/` documentent la première remise. Le parcours ci-dessus décrit la nouvelle application Atelier.
+Le [rapport professionnel](rapport/Rapport_Professionnel_JardinBot.pdf), le [guide visuel](rapport/Guide_Visuel_JardinBot.pdf) et la [présentation PowerPoint](soutenance/JardinBot_Soutenance.pptx) sont disponibles avec le code. Le suivi détaillé se trouve dans [REMISE_MINI.md](REMISE_MINI.md). Le rapport distingue les résultats exploratoires de la validation mT5 et du déploiement public, qui restent à compléter.

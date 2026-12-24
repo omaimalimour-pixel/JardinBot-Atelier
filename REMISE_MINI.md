@@ -11,7 +11,9 @@ Sujet · Conseils généraux sur les cultures, l’irrigation et les maladies de
 | Tests automatisés | [Tests du projet](tests/test_project.py) | Onze contrôles sous Python 3.11.9 et Streamlit 1.52.2 couvrent la recherche, les sources, le diagnostic, le carnet et les rubriques de l’application. |
 | Dépendances | [Application légère](requirements.txt) et [mode mT5](requirements-mt5.txt) | Python 3.11 et Streamlit 1.52.2 utilisés pour la vérification locale. |
 | Rapport technique | [Rapport PDF](rapport/JardinBot_Rapport_Technique.pdf) | Version Atelier, avec les résultats observés et leurs limites. |
-| Présentation | [Diapositives PowerPoint](soutenance/JardinBot_Soutenance.pptx) | Version Atelier pour la soutenance. |
+| Rapport professionnel | [Rapport du projet](rapport/Rapport_Professionnel_JardinBot.pdf) | Inclut l’analyse actualisée, la comparaison de recherche avant/après et les limites. |
+| Guide visuel | [Guide illustré PDF](rapport/Guide_Visuel_JardinBot.pdf) | Parcours de l’assistant, du diagnostic, de la bibliothèque et des résultats. |
+| Présentation | [Diapositives PowerPoint](soutenance/JardinBot_Soutenance.pptx) | Soutenance mise à jour avec les résultats après extension et l’état réel de mT5. |
 | Lien GitHub | [JardinBot-Atelier](https://github.com/omaimalimour-pixel/JardinBot-Atelier) | Dépôt public. Un clonage sans authentification a été vérifié. |
 | Lien public de l’application | Streamlit Community Cloud, fichier `app.py` sur `main` | À valider après connexion au service d’hébergement. |
 
