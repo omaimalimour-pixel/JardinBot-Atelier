@@ -14,6 +14,7 @@ Sujet · Conseils généraux sur les cultures, l’irrigation et les maladies de
 | Rapport professionnel | [Rapport du projet](rapport/Rapport_Professionnel_JardinBot.pdf) | Inclut l’analyse actualisée, la comparaison de recherche avant/après et les limites. |
 | Guide visuel | [Guide illustré PDF](rapport/Guide_Visuel_JardinBot.pdf) | Parcours de l’assistant, du diagnostic, de la bibliothèque et des résultats. |
 | Présentation | [Diapositives PowerPoint](soutenance/JardinBot_Soutenance.pptx) | Soutenance mise à jour avec les résultats après extension et l’état réel de mT5. |
+| Guide pédagogique | [Guide explicatif illustré](docs/Guide_Explicatif_JardinBot.pdf) | Définitions simples, parcours des données et du modèle, mesures Colab datées et quatre captures de l’application. |
 | Lien GitHub | [JardinBot-Atelier](https://github.com/omaimalimour-pixel/JardinBot-Atelier) | Dépôt public. Un clonage sans authentification a été vérifié. |
 | Lien public de l’application | Streamlit Community Cloud, fichier `app.py` sur `main` | À valider après connexion au service d’hébergement. |
 

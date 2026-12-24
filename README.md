@@ -108,4 +108,4 @@ Le mode léger s’appuie sur `requirements.txt`. Pour une instance avec mT5, in
 
 ## Documents d’équipe
 
-Le [rapport professionnel](rapport/Rapport_Professionnel_JardinBot.pdf), le [guide visuel](rapport/Guide_Visuel_JardinBot.pdf) et la [présentation PowerPoint](soutenance/JardinBot_Soutenance.pptx) sont disponibles avec le code. Le suivi détaillé se trouve dans [REMISE_MINI.md](REMISE_MINI.md). Le rapport distingue les résultats exploratoires de la validation mT5 et du déploiement public, qui restent à compléter.
+Le [guide explicatif illustré](docs/Guide_Explicatif_JardinBot.pdf) présente le projet, le vocabulaire et quatre écrans de l’application. Le [rapport professionnel](rapport/Rapport_Professionnel_JardinBot.pdf), le [guide visuel](rapport/Guide_Visuel_JardinBot.pdf) et la [présentation PowerPoint](soutenance/JardinBot_Soutenance.pptx) sont aussi disponibles. Le suivi détaillé se trouve dans [REMISE_MINI.md](REMISE_MINI.md). Le rapport distingue les résultats exploratoires de la validation mT5 et du déploiement public, qui restent à compléter.
