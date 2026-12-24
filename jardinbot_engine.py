@@ -622,8 +622,7 @@ class Engine:
         with self._generation_lock, torch.inference_mode():
             ids = model.generate(
                 **tokens, max_new_tokens=config.get("max_new_tokens", 128),
-                do_sample=False, num_beams=2, no_repeat_ngram_size=3,
-                renormalize_logits=True,
+                do_sample=False, num_beams=2, use_cache=True,
             )
         return tokenizer.decode(ids[0], skip_special_tokens=True).strip()
 
