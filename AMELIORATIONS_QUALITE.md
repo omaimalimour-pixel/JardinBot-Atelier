@@ -1,22 +1,19 @@
 # Améliorations qualité · Chatbot agricole
 
-## Portée de cette version
-
-Le projet conserve JardinBot Atelier comme nom de l’application. Il vise des conseils généraux sur les cultures, l’irrigation et les maladies des plantes.
-
 ## Changements
 
-- Le jeu de test comprend une relecture de périmètre par question d’origine dans data/evaluation_portee_test.csv. Les classements distinguent le contenu agricole, les thèmes connexes et les sujets hors périmètre.
-- Le rapport d’évaluation du mode recherche contient une vue par langue et une vue par périmètre. L’application présente les deux tables dans la rubrique Qualité.
-- Dix tests automatisés couvrent les fiches dans cinq langues, les questions vides et trop longues, les règles de diagnostic, la fusion du carnet, le jeu d’évaluation et l’ouverture des cinq pages.
-- Le rapport MINI et le guide de remise expliquent la portée du test et la commande de tests.
+- Ajout de 65 fiches sourcées sur 13 sujets en français, anglais, arabe, espagnol et allemand.
+- Ajout de règles multilingues pour diriger les reformulations vers les fiches adaptées.
+- Mise à jour de la bibliothèque, de la rubrique Qualité et du calcul d’évaluation.
+- Ajout d’un état de comparaison avant/après extension, avec une limite claire sur l’usage du jeu historique.
+- Onze tests automatisés couvrent les fiches et leurs sources, les entrées invalides, le diagnostic, le carnet, l’évaluation et les cinq pages Streamlit.
 
 ## Résultats observés
 
-Python 3.11.9 et Streamlit 1.52.2. Les dix tests passent. Sur le jeu complet, la recherche retrouve 14 réponses parmi 90 questions. Dans les 70 questions classées dans le périmètre, elle en retrouve 13. Le F1 lexical moyen est de 3,3 % sur ce sous-ensemble.
+Sous Python 3.11.9 et Streamlit 1.52.2, les onze tests passent. Sur les 70 questions classées dans le périmètre, le moteur retrouve 49 réponses après extension (70,0 %; F1 lexical 13,2 %), contre 13 avant extension (18,6 %; 3,3 %). Au total, il retrouve 50 réponses sur 90. Aucune des dix questions hors périmètre ne reçoit de réponse.
 
-Le classement de périmètre est une première lecture des 18 questions d’origine en anglais. L’équipe doit confirmer les deux questions classées hors périmètre et les sujets connexes. Le F1 lexical ne remplace pas une évaluation horticole humaine.
+Les thèmes du jeu historique ont guidé l’extension. Les résultats après extension sont exploratoires, pas une validation indépendante. L’équipe doit confirmer les catégories, relire les traductions et évaluer la pertinence horticole. Le F1 lexical ne mesure pas la justesse d’un conseil.
 
-## Éléments toujours requis pour la remise
+## Éléments encore requis pour la remise
 
-Le notebook mT5 n’a pas été exécuté sur GPU dans cette session. Les poids entraînés et validés sont absents. L’application n’est pas encore disponible à une URL publique vérifiée. Ces résultats restent à fournir avec l’accès à Colab et au service de déploiement.
+Le notebook mT5 n’a pas été exécuté faute de session GPU/Colab active. Les poids entraînés et validés restent absents. L’application n’a pas encore d’URL publique vérifiée, faute de session de déploiement connectée.
