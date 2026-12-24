@@ -130,7 +130,7 @@ def profile(status):
             "model": "Modèle mT5",
         }
         return st.radio("Mode de réponse", tuple(labels), format_func=labels.__getitem__)
-    st.markdown('<span class="atelier-meta">Conseils sourcés</span>', unsafe_allow_html=True)
+    st.markdown('<span class="atelier-meta">Réponses immédiates · sources vérifiables</span>', unsafe_allow_html=True)
     return "retrieval"
 
 
@@ -156,7 +156,7 @@ def add_turn(question, language, mode):
     question = question.strip()
     if not question:
         return
-    with st.spinner("JardinBot cherche un conseil…"):
+    with st.spinner("JardinBot prépare sa réponse…"):
         result = engine().answer(question, language, mode)
     st.session_state.atelier_turns.append({
         "question": question,
@@ -175,7 +175,7 @@ def show_turn(item, index):
     with st.chat_message("assistant"):
         caption = {
             "model": "Généré par mT5",
-            "retrieval": "Conseil issu du corpus",
+            "retrieval": "Réponse de JardinBot · source vérifiable",
             "unavailable": "Question à préciser",
         }.get(item["mode"], "JardinBot")
         st.markdown(f'<span class="atelier-meta">{caption}</span>', unsafe_allow_html=True)
@@ -185,7 +185,7 @@ def show_turn(item, index):
         if item["sources"]:
             first = item["sources"][0]
             title = first.get("title", "Source")
-            with st.expander(f"Source · {title}"):
+            with st.expander(f"Référence du conseil · {title}"):
                 for source in item["sources"]:
                     if source.get("question"):
                         display_text(source["question"], lang)
