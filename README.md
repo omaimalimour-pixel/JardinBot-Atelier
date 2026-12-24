@@ -58,6 +58,31 @@ Les tests automatisés couvrent les fiches des cinq langues, le refus de questio
 
 4. Redémarre l’application. Dans la barre latérale, choisis **Modèle mT5** ou **Automatique**. Utilise les poids et le tokenizer du même export. Le mode automatique bascule vers une fiche si le chargement ou la génération échoue.
 
+## État de conformité MINI (à vérifier avant la soutenance)
+
+Le dépôt contient les notebooks Colab, les données et leur provenance, le code Streamlit,
+les dépendances, le rapport technique et la présentation. La présence des fichiers
+ne prouve pas à elle seule la conformité fonctionnelle.
+
+**Points encore bloquants :**
+- Le dossier `jardinbot_model/` ne contient pas de poids mT5 validés : en l'état,
+  l'application répond principalement par recherche dans les fiches. Ne pas présenter
+  ces réponses comme des générations Transformer.
+- Les résultats historiques de mT5 sont faibles et montrent des marqueurs
+  `<extra_id_0>`. Réexécuter le notebook sur GPU, vérifier les sorties et
+  exporter un checkpoint exploitable avant de l'intégrer.
+- Le lien public Streamlit n'a pas été vérifié. Tester l'URL depuis un autre appareil.
+- Harmoniser les diapositives avec les résultats du rapport : cinq époques ont été
+  exécutées, mais cela ne valide pas la qualité du modèle.
+- Mesurer la latence réelle avec `python benchmark_reponses.py` (mode recherche
+  uniquement), puis mesurer séparément mT5 une fois le checkpoint installé.
+
+La couverture de 70 % et le F1 lexical de 13,2 % portent sur la recherche,
+sur un jeu qui a guidé l'extension des fiches. Ils ne mesurent pas mT5 et
+ne constituent pas un test indépendant après extension.
+
+Consulter [l'audit des livrables](AUDIT_CONFORMITE_MINI.md).
+
 ## Publier
 
 Dans un dépôt GitHub que l’équipe administre, place `app.py`, `jardinbot_engine.py`, `plant_diagnostic.py`, `garden_journal.py`, les dépendances, `.streamlit`, `assets` et `data`. Utilise `app.py` comme point d’entrée et choisis Python 3.11 dans le service d’hébergement. [Guide Streamlit Community Cloud](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app)
