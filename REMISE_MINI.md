@@ -4,11 +4,11 @@ Sujet · Conseils généraux sur les cultures, l’irrigation et les maladies de
 
 | Livrable demandé | Où le retrouver | État vérifié |
 |---|---|---|
-| Notebooks Google Colab | [Préparation](notebooks/JardinBot_Membre1_5_langues_Colab.ipynb) et [entraînement](notebooks/JardinBot_Membre2_Entrainement_Colab.ipynb) | La préparation a produit les jeux livrés. Le notebook d’entraînement contrôle les pertes, les prédictions et les fichiers exportés. |
+| Notebooks Google Colab | [Préparation](notebooks/JardinBot_Membre1_5_langues_Colab.ipynb) et [entraînement](notebooks/JardinBot_Membre2_Entrainement_Colab.ipynb) | La préparation a produit les jeux livrés. Le notebook d’entraînement contrôle les pertes et les prédictions. Sa copie publiée ne contient pas encore de résultats enregistrés d’un entraînement complet ni d’archive de poids. |
 | Dataset utilisé et source | [Archive des données](donnees/JardinBot_Membre1_5_langues.zip) et [métadonnées](data/dataset_metadata.json) | 600 exemples, 420 pour l’entraînement, 90 pour la validation et 90 pour le test. Les identifiants de source restent séparés entre les jeux. |
 | Code source | [Application](app.py), [moteur](jardinbot_engine.py), [diagnostic guidé](plant_diagnostic.py) et [carnet](garden_journal.py) | Démarrage, conversation sourcée, sauvegarde de conseils et cinq rubriques vérifiés depuis une copie du dépôt public. |
 | Fiches horticoles sourcées | [Extension multilingue](data/conseils_extension.jsonl) et [note de périmètre](data/EXTENSION_CONSEILS.md) | 65 fiches sur 13 sujets, chacune avec une référence; français, anglais, arabe, espagnol et allemand. Les traductions attendent une relecture d’équipe. |
-| Tests automatisés | [Tests du projet](tests/test_project.py) | Onze contrôles sous Python 3.11.9 et Streamlit 1.52.2 couvrent la recherche, les sources, le diagnostic, le carnet et les rubriques de l’application. |
+| Tests automatisés | [Tests du projet](tests/test_project.py) et [GitHub Actions](.github/workflows/tests.yml) | Douze contrôles couvrent la recherche, les sources, le diagnostic, le carnet et les rubriques de l’application. Les 12 passent en local sous Python 3.11.9 et Streamlit 1.52.2. La CI les lance sur Python 3.11 à chaque push sur `main` et chaque pull request. |
 | Dépendances | [Application légère](requirements.txt) et [mode mT5](requirements-mt5.txt) | Python 3.11 et Streamlit 1.52.2 utilisés pour la vérification locale. |
 | Rapport technique | [Rapport PDF](rapport/JardinBot_Rapport_Technique.pdf) | Version Atelier, avec les résultats observés et leurs limites. |
 | Rapport professionnel | [Rapport du projet](rapport/Rapport_Professionnel_JardinBot.pdf) | Inclut l’analyse actualisée, la comparaison de recherche avant/après et les limites. |

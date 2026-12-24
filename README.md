@@ -44,7 +44,13 @@ Depuis le dossier du projet, la mesure se reproduit avec python evaluer_recherch
 
 ## Contrôles locaux
 
-Les tests automatisés couvrent les fiches des cinq langues, le refus de questions vides ou trop longues, plusieurs pistes du diagnostic, la fusion d’une sauvegarde du carnet et les cinq rubriques Streamlit. Lance-les avec python -m unittest discover -s tests après installation des dépendances.
+Les tests automatisés couvrent les fiches des cinq langues, le refus de questions vides ou trop longues, plusieurs pistes du diagnostic, la fusion d’une sauvegarde du carnet et les cinq rubriques Streamlit. Après l’installation, lance-les dans PowerShell avec :
+
+```powershell
+.\.venv\Scripts\python.exe -m unittest discover -s tests -v
+```
+
+Le même contrôle s’exécute automatiquement à chaque push sur `main` et pour chaque pull request avec [GitHub Actions](.github/workflows/tests.yml).
 
 ## Entraîner et intégrer mT5
 
@@ -68,10 +74,14 @@ ne prouve pas à elle seule la conformité fonctionnelle.
 - Le dossier `jardinbot_model/` ne contient pas de poids mT5 validés : en l'état,
   l'application répond principalement par recherche dans les fiches. Ne pas présenter
   ces réponses comme des générations Transformer.
+- Le notebook contient des changements qui enregistrent les meilleurs checkpoints,
+  mais la copie publiée ne contient pas encore les sorties d'un entraînement, du test
+  et de l'export terminés.
 - Les résultats historiques de mT5 sont faibles et montrent des marqueurs
   `<extra_id_0>`. Réexécuter le notebook sur GPU, vérifier les sorties et
   exporter un checkpoint exploitable avant de l'intégrer.
-- Le lien public Streamlit n'a pas été vérifié. Tester l'URL depuis un autre appareil.
+- Le lien public Streamlit n'est pas encore disponible. Publier l'application puis
+  tester l'URL depuis un autre appareil.
 - Harmoniser les diapositives avec les résultats du rapport : cinq époques ont été
   exécutées, mais cela ne valide pas la qualité du modèle.
 - Mesurer la latence réelle avec `python benchmark_reponses.py` (mode recherche

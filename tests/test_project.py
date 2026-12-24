@@ -6,6 +6,7 @@ from garden_journal import _merge_section, _parse_backup
 from jardinbot_engine import Engine
 from plant_diagnostic import Observation, assess_observation
 from evaluer_recherche import evaluate
+from benchmark_reponses import QUESTIONS
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -47,6 +48,13 @@ class SearchTests(unittest.TestCase):
                 self.assertEqual(answer.mode, "retrieval")
                 self.assertEqual(answer.sources[0]["kind"], "guide")
                 self.assertTrue(answer.sources[0]["url"].startswith("https://"))
+
+    def test_benchmark_question_finds_a_response_in_all_five_languages(self):
+        for language, question in QUESTIONS.items():
+            with self.subTest(language=language):
+                answer = self.engine.answer(question, language, "retrieval")
+                self.assertEqual(answer.mode, "retrieval")
+                self.assertTrue(answer.sources)
 
     def test_empty_and_overlong_questions_are_not_searched(self):
         self.assertEqual(self.engine.answer("  ", "fr").mode, "unavailable")
